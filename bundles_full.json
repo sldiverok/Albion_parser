@@ -1,0 +1,2920 @@
+[
+  {
+    "bundle_code": "blight_staff_group_pvp_healer_build",
+    "bundle_name": "Blight Staff Group PvP Healer Build",
+    "items": [
+      {
+        "name": "Elder's Blight Staff",
+        "code": "T8_2H_NATURESTAFF_HELL"
+      },
+      {
+        "name": "Elder's Scholar Cowl",
+        "code": "T8_HEAD_CLOTH_SET1"
+      },
+      {
+        "name": "Elder's Lymhurst Cape",
+        "code": "T8_CAPEITEM_FW_LYMHURST"
+      },
+      {
+        "name": "Elder's Robe of Purity",
+        "code": "T8_ARMOR_CLOTH_AVALON"
+      },
+      {
+        "name": "Elder's Mercenary Shoes",
+        "code": "T8_SHOES_LEATHER_SET1"
+      }
+    ]
+  },
+  {
+    "bundle_code": "hallowfall_healer_group_pvp_build",
+    "bundle_name": "Hallowfall Healer Group PvP Build",
+    "items": [
+      {
+        "name": "Elder's Hallowfall",
+        "code": "T8_MAIN_HOLYSTAFF_AVALON"
+      },
+      {
+        "name": "Elder's Mistcaller",
+        "code": "T8_OFF_HORN_KEEPER"
+      },
+      {
+        "name": "Elder's Knight Helmet",
+        "code": "T8_HEAD_PLATE_SET2"
+      },
+      {
+        "name": "Elder's Lymhurst Cape",
+        "code": "T8_CAPEITEM_FW_LYMHURST"
+      },
+      {
+        "name": "Elder's Robe of Purity",
+        "code": "T8_ARMOR_CLOTH_AVALON"
+      },
+      {
+        "name": "Elder's Mercenary Shoes",
+        "code": "T8_SHOES_LEATHER_SET1"
+      }
+    ]
+  },
+  {
+    "bundle_code": "heron_spear_group_pvp_build",
+    "bundle_name": "Heron Spear Group PvP Build",
+    "items": [
+      {
+        "name": "Elder's Heron Spear",
+        "code": "T8_MAIN_SPEAR_KEEPER"
+      },
+      {
+        "name": "Elder's Muisak",
+        "code": "T8_OFF_DEMONSKULL_HELL"
+      },
+      {
+        "name": "Elder's Scholar Cowl",
+        "code": "T8_HEAD_CLOTH_SET1"
+      },
+      {
+        "name": "Elder's Lymhurst Cape",
+        "code": "T8_CAPEITEM_FW_LYMHURST"
+      },
+      {
+        "name": "Elder's Hellion Jacket",
+        "code": "T8_ARMOR_LEATHER_HELL"
+      },
+      {
+        "name": "Elder's Stalker Shoes",
+        "code": "T8_SHOES_LEATHER_MORGANA"
+      }
+    ]
+  },
+  {
+    "bundle_code": "cursed_skull_group_pvp_build",
+    "bundle_name": "Cursed Skull Group PvP Build",
+    "items": [
+      {
+        "name": "Elder's Cursed Skull",
+        "code": "T8_2H_SKULLORB_HELL"
+      },
+      {
+        "name": "Elder's Helmet of Valor",
+        "code": "T8_HEAD_PLATE_AVALON"
+      },
+      {
+        "name": "Elder's Lymhurst Cape",
+        "code": "T8_CAPEITEM_FW_LYMHURST"
+      },
+      {
+        "name": "Elder's Feyscale Robe",
+        "code": "T8_ARMOR_CLOTH_FEY"
+      },
+      {
+        "name": "Elder's Scholar Sandals",
+        "code": "T8_SHOES_CLOTH_SET1"
+      }
+    ]
+  },
+  {
+    "bundle_code": "demonic_staff_group_pvp_build",
+    "bundle_name": "Demonic Staff Group PvP Build",
+    "items": [
+      {
+        "name": "Elder's Demonic Staff",
+        "code": "T8_2H_DEMONICSTAFF"
+      },
+      {
+        "name": "Elder's Cleric Cowl",
+        "code": "T8_HEAD_CLOTH_SET2"
+      },
+      {
+        "name": "Elder's Lymhurst Cape",
+        "code": "T8_CAPEITEM_FW_LYMHURST"
+      },
+      {
+        "name": "Elder's Feyscale Robe",
+        "code": "T8_ARMOR_CLOTH_FEY"
+      },
+      {
+        "name": "Elder's Scholar Sandals",
+        "code": "T8_SHOES_CLOTH_SET1"
+      }
+    ]
+  },
+  {
+    "bundle_code": "great_frost_staff_group_pvp_build",
+    "bundle_name": "Great Frost Staff Group PvP Build",
+    "items": [
+      {
+        "name": "Elder's Great Frost Staff",
+        "code": "T8_2H_FROSTSTAFF"
+      },
+      {
+        "name": "Elder's Helmet of Valor",
+        "code": "T8_HEAD_PLATE_AVALON"
+      },
+      {
+        "name": "Elder's Lymhurst Cape",
+        "code": "T8_CAPEITEM_FW_LYMHURST"
+      },
+      {
+        "name": "Elder's Feyscale Robe",
+        "code": "T8_ARMOR_CLOTH_FEY"
+      },
+      {
+        "name": "Elder's Stalker Shoes",
+        "code": "T8_SHOES_LEATHER_MORGANA"
+      }
+    ]
+  },
+  {
+    "bundle_code": "primal_staff_support_group_pvp_build",
+    "bundle_name": "Primal Staff Support Group PvP Build",
+    "items": [
+      {
+        "name": "Elder's Primal Staff",
+        "code": "T8_2H_SHAPESHIFTER_SET3"
+      },
+      {
+        "name": "Elder's Helmet of Valor",
+        "code": "T8_HEAD_PLATE_AVALON"
+      },
+      {
+        "name": "Elder's Lymhurst Cape",
+        "code": "T8_CAPEITEM_FW_LYMHURST"
+      },
+      {
+        "name": "Elder's Judicator Armor",
+        "code": "T8_ARMOR_PLATE_KEEPER"
+      },
+      {
+        "name": "Elder's Graveguard Boots",
+        "code": "T8_SHOES_PLATE_UNDEAD"
+      }
+    ]
+  },
+  {
+    "bundle_code": "1h_dagger_solo_pvp_build",
+    "bundle_name": "1H Dagger Solo PvP Build",
+    "items": [
+      {
+        "name": "Elder's Dagger",
+        "code": "T8_MAIN_DAGGER"
+      },
+      {
+        "name": "Elder's Torch",
+        "code": "T8_OFF_TORCH"
+      },
+      {
+        "name": "Elder's Helmet of Valor",
+        "code": "T8_HEAD_PLATE_AVALON"
+      },
+      {
+        "name": "Elder's Lymhurst Cape",
+        "code": "T8_CAPEITEM_FW_LYMHURST"
+      },
+      {
+        "name": "Elder's Hunter Jacket",
+        "code": "T8_ARMOR_LEATHER_SET2"
+      },
+      {
+        "name": "Elder's Cleric Sandals",
+        "code": "T8_SHOES_CLOTH_SET2"
+      }
+    ]
+  },
+  {
+    "bundle_code": "1h_spear_solo_mists_and_corrupted_dungeons_pvp_build",
+    "bundle_name": "1H Spear Solo Mists & Corrupted Dungeons PvP Build",
+    "items": [
+      {
+        "name": "Elder's Spear",
+        "code": "T8_MAIN_SPEAR"
+      },
+      {
+        "name": "Elder's Muisak",
+        "code": "T8_OFF_DEMONSKULL_HELL"
+      },
+      {
+        "name": "Elder's Hunter Hood",
+        "code": "T8_HEAD_LEATHER_SET2"
+      },
+      {
+        "name": "Elder's Thetford Cape",
+        "code": "T8_CAPEITEM_FW_THETFORD"
+      },
+      {
+        "name": "Elder's Assassin Jacket",
+        "code": "T8_ARMOR_LEATHER_SET3"
+      },
+      {
+        "name": "Elder's Soldier Boots",
+        "code": "T8_SHOES_PLATE_SET1"
+      }
+    ]
+  },
+  {
+    "bundle_code": "battleaxe_solo_pvp_build",
+    "bundle_name": "Battleaxe Solo PvP Build",
+    "items": [
+      {
+        "name": "Elder's Battleaxe",
+        "code": "T8_MAIN_AXE"
+      },
+      {
+        "name": "Elder's Muisak",
+        "code": "T8_OFF_DEMONSKULL_HELL"
+      },
+      {
+        "name": "Elder's Hunter Hood",
+        "code": "T8_HEAD_LEATHER_SET2"
+      },
+      {
+        "name": "Elder's Martlock Cape",
+        "code": "T8_CAPEITEM_FW_MARTLOCK"
+      },
+      {
+        "name": "Elder's Mage Robe",
+        "code": "T8_ARMOR_CLOTH_SET3"
+      },
+      {
+        "name": "Elder's Scholar Sandals",
+        "code": "T8_SHOES_CLOTH_SET1"
+      }
+    ]
+  },
+  {
+    "bundle_code": "bloodletter_open_world_pvp_build",
+    "bundle_name": "Bloodletter Open World PvP Build",
+    "items": [
+      {
+        "name": "Elder's Bloodletter",
+        "code": "T8_MAIN_RAPIER_MORGANA"
+      },
+      {
+        "name": "Elder's Mistcaller",
+        "code": "T8_OFF_HORN_KEEPER"
+      },
+      {
+        "name": "Elder's Cultist Cowl",
+        "code": "T8_HEAD_CLOTH_MORGANA"
+      },
+      {
+        "name": "Elder's Undead Cape",
+        "code": "T8_CAPEITEM_UNDEAD"
+      },
+      {
+        "name": "Elder's Stalker Jacket",
+        "code": "T8_ARMOR_LEATHER_MORGANA"
+      },
+      {
+        "name": "Elder's Sandals of Purity",
+        "code": "T8_SHOES_CLOTH_AVALON"
+      }
+    ]
+  },
+  {
+    "bundle_code": "brawler_gloves_solo_pvp_build",
+    "bundle_name": "Brawler Gloves Solo PvP Build",
+    "items": [
+      {
+        "name": "Elder's Brawler Gloves",
+        "code": "T8_2H_KNUCKLES_SET1"
+      },
+      {
+        "name": "Elder's Assassin Hood",
+        "code": "T8_HEAD_LEATHER_SET3"
+      },
+      {
+        "name": "Elder's Keeper Cape",
+        "code": "T8_CAPEITEM_KEEPER"
+      },
+      {
+        "name": "Elder's Cleric Robe",
+        "code": "T8_ARMOR_CLOTH_SET2"
+      },
+      {
+        "name": "Elder's Assassin Shoes",
+        "code": "T8_SHOES_LEATHER_SET3"
+      }
+    ]
+  },
+  {
+    "bundle_code": "carving_sword_solo_pvp_build",
+    "bundle_name": "Carving Sword Solo PvP Build",
+    "items": [
+      {
+        "name": "Elder's Carving Sword",
+        "code": "T8_2H_CLEAVER_HELL"
+      },
+      {
+        "name": "Elder's Fiend Cowl",
+        "code": "T8_HEAD_CLOTH_HELL"
+      },
+      {
+        "name": "Elder's Undead Cape",
+        "code": "T8_CAPEITEM_UNDEAD"
+      },
+      {
+        "name": "Elder's Mistwalker Jacket",
+        "code": "T8_ARMOR_LEATHER_FEY"
+      },
+      {
+        "name": "Elder's Soldier Boots",
+        "code": "T8_SHOES_PLATE_SET1"
+      }
+    ]
+  },
+  {
+    "bundle_code": "claymore_solo_pvp_build",
+    "bundle_name": "Claymore Solo PvP Build",
+    "items": [
+      {
+        "name": "Elder's Claymore",
+        "code": "T8_2H_CLAYMORE"
+      },
+      {
+        "name": "Elder's Fiend Cowl",
+        "code": "T8_HEAD_CLOTH_HELL"
+      },
+      {
+        "name": "Elder's Thetford Cape",
+        "code": "T8_CAPEITEM_FW_THETFORD"
+      },
+      {
+        "name": "Elder's Mercenary Jacket",
+        "code": "T8_ARMOR_LEATHER_SET1"
+      },
+      {
+        "name": "Elder's Soldier Boots",
+        "code": "T8_SHOES_PLATE_SET1"
+      }
+    ]
+  },
+  {
+    "bundle_code": "daybreaker_pvp_build",
+    "bundle_name": "Daybreaker PvP Build",
+    "items": [
+      {
+        "name": "Elder's Daybreaker",
+        "code": "T8_MAIN_SPEAR_LANCE_AVALON"
+      },
+      {
+        "name": "Elder's Muisak",
+        "code": "T8_OFF_DEMONSKULL_HELL"
+      },
+      {
+        "name": "Elder's Hunter Hood",
+        "code": "T8_HEAD_LEATHER_SET2"
+      },
+      {
+        "name": "Elder's Thetford Cape",
+        "code": "T8_CAPEITEM_FW_THETFORD"
+      },
+      {
+        "name": "Elder's Assassin Jacket",
+        "code": "T8_ARMOR_LEATHER_SET3"
+      },
+      {
+        "name": "Elder's Soldier Boots",
+        "code": "T8_SHOES_PLATE_SET1"
+      }
+    ]
+  },
+  {
+    "bundle_code": "deathgivers_solo_pvp_build",
+    "bundle_name": "Deathgivers Solo PvP Build",
+    "items": [
+      {
+        "name": "Elder's Deathgivers",
+        "code": "T8_2H_DUALSICKLE_UNDEAD"
+      },
+      {
+        "name": "Elder's Duskweaver Helmet",
+        "code": "T8_HEAD_PLATE_FEY"
+      },
+      {
+        "name": "Elder's Caerleon Cape",
+        "code": "T8_CAPEITEM_FW_CAERLEON"
+      },
+      {
+        "name": "Elder's Mage Robe",
+        "code": "T8_ARMOR_CLOTH_SET3"
+      },
+      {
+        "name": "Elder's Assassin Shoes",
+        "code": "T8_SHOES_LEATHER_SET3"
+      }
+    ]
+  },
+  {
+    "bundle_code": "double_bladed_staff_open_world_pvp_build",
+    "bundle_name": "Double Bladed Staff Open World PvP Build",
+    "items": [
+      {
+        "name": "Elder's Double Bladed Staff",
+        "code": "T8_2H_DOUBLEBLADEDSTAFF"
+      },
+      {
+        "name": "Elder's Cultist Cowl",
+        "code": "T8_HEAD_CLOTH_MORGANA"
+      },
+      {
+        "name": "Elder's Avalonian Cape",
+        "code": "T8_CAPEITEM_AVALON"
+      },
+      {
+        "name": "Elder's Stalker Jacket",
+        "code": "T8_ARMOR_LEATHER_MORGANA"
+      },
+      {
+        "name": "Elder's Scholar Sandals",
+        "code": "T8_SHOES_CLOTH_SET1"
+      }
+    ]
+  },
+  {
+    "bundle_code": "dual_swords_open_world_pvp_build",
+    "bundle_name": "Dual Swords Open World PvP Build",
+    "items": [
+      {
+        "name": "Elder's Dual Swords",
+        "code": "T8_2H_DUALSWORD"
+      },
+      {
+        "name": "Elder's Fiend Cowl",
+        "code": "T8_HEAD_CLOTH_HELL"
+      },
+      {
+        "name": "Elder's Thetford Cape",
+        "code": "T8_CAPEITEM_FW_THETFORD"
+      },
+      {
+        "name": "Elder's Mercenary Jacket",
+        "code": "T8_ARMOR_LEATHER_SET1"
+      },
+      {
+        "name": "Elder's Soldier Boots",
+        "code": "T8_SHOES_PLATE_SET1"
+      }
+    ]
+  },
+  {
+    "bundle_code": "fists_of_avalon_solo_pvp_build",
+    "bundle_name": "Fists of Avalon Solo PvP Build",
+    "items": [
+      {
+        "name": "Elder's Fists of Avalon",
+        "code": "T8_2H_KNUCKLES_AVALON"
+      },
+      {
+        "name": "Elder's Cowl of Purity",
+        "code": "T8_HEAD_CLOTH_AVALON"
+      },
+      {
+        "name": "Elder's Undead Cape",
+        "code": "T8_CAPEITEM_UNDEAD"
+      },
+      {
+        "name": "Elder's Mistwalker Jacket",
+        "code": "T8_ARMOR_LEATHER_FEY"
+      },
+      {
+        "name": "Elder's Scholar Sandals",
+        "code": "T8_SHOES_CLOTH_SET1"
+      }
+    ]
+  },
+  {
+    "bundle_code": "grailseeker_ganking_pvp_build",
+    "bundle_name": "Grailseeker Ganking PvP Build",
+    "items": [
+      {
+        "name": "Elder's Grailseeker",
+        "code": "T8_2H_QUARTERSTAFF_AVALON"
+      },
+      {
+        "name": "Elder's Skinner Cap",
+        "code": "T8_HEAD_GATHERER_HIDE"
+      },
+      {
+        "name": "Elder's Demon Cape",
+        "code": "T8_CAPEITEM_DEMON"
+      },
+      {
+        "name": "Elder's Graveguard Armor",
+        "code": "T8_ARMOR_PLATE_UNDEAD"
+      },
+      {
+        "name": "Elder's Hunter Shoes",
+        "code": "T8_SHOES_LEATHER_SET2"
+      }
+    ]
+  },
+  {
+    "bundle_code": "great_hammer_solo_pvp_build",
+    "bundle_name": "Great Hammer Solo PvP Build",
+    "items": [
+      {
+        "name": "Elder's Great Hammer",
+        "code": "T8_2H_HAMMER"
+      },
+      {
+        "name": "Elder's Cultist Cowl",
+        "code": "T8_HEAD_CLOTH_MORGANA"
+      },
+      {
+        "name": "Elder's Avalonian Cape",
+        "code": "T8_CAPEITEM_AVALON"
+      },
+      {
+        "name": "Elder's Stalker Jacket",
+        "code": "T8_ARMOR_LEATHER_MORGANA"
+      },
+      {
+        "name": "Elder's Scholar Sandals",
+        "code": "T8_SHOES_CLOTH_SET1"
+      }
+    ]
+  },
+  {
+    "bundle_code": "hellfire_hands_solo_pvp_build",
+    "bundle_name": "Hellfire Hands Solo PvP Build",
+    "items": [
+      {
+        "name": "Elder's Hellfire Hands",
+        "code": "T8_2H_KNUCKLES_HELL"
+      },
+      {
+        "name": "Elder's Royal Helmet",
+        "code": "T8_HEAD_PLATE_ROYAL"
+      },
+      {
+        "name": "Elder's Thetford Cape",
+        "code": "T8_CAPEITEM_FW_THETFORD"
+      },
+      {
+        "name": "Elder's Assassin Jacket",
+        "code": "T8_ARMOR_LEATHER_SET3"
+      },
+      {
+        "name": "Elder's Assassin Shoes",
+        "code": "T8_SHOES_LEATHER_SET3"
+      }
+    ]
+  },
+  {
+    "bundle_code": "heron_spear_solo_pvp_build",
+    "bundle_name": "Heron Spear Solo PvP Build",
+    "items": [
+      {
+        "name": "Elder's Heron Spear",
+        "code": "T8_MAIN_SPEAR_KEEPER"
+      },
+      {
+        "name": "Elder's Muisak",
+        "code": "T8_OFF_DEMONSKULL_HELL"
+      },
+      {
+        "name": "Elder's Hunter Hood",
+        "code": "T8_HEAD_LEATHER_SET2"
+      },
+      {
+        "name": "Elder's Lymhurst Cape",
+        "code": "T8_CAPEITEM_FW_LYMHURST"
+      },
+      {
+        "name": "Elder's Mage Robe",
+        "code": "T8_ARMOR_CLOTH_SET3"
+      },
+      {
+        "name": "Elder's Knight Boots",
+        "code": "T8_SHOES_PLATE_SET2"
+      }
+    ]
+  },
+  {
+    "bundle_code": "1h_cursed_staff_open_world_pvp_build",
+    "bundle_name": "1H Cursed Staff Open World PvP Build",
+    "items": [
+      {
+        "name": "Elder's Cursed Staff",
+        "code": "T8_MAIN_CURSEDSTAFF"
+      },
+      {
+        "name": "Elder's Shield",
+        "code": "T8_OFF_SHIELD"
+      },
+      {
+        "name": "Elder's Hunter Hood",
+        "code": "T8_HEAD_LEATHER_SET2"
+      },
+      {
+        "name": "Elder's Caerleon Cape",
+        "code": "T8_CAPEITEM_FW_CAERLEON"
+      },
+      {
+        "name": "Elder's Cleric Robe",
+        "code": "T8_ARMOR_CLOTH_SET2"
+      },
+      {
+        "name": "Elder's Soldier Boots",
+        "code": "T8_SHOES_PLATE_SET1"
+      }
+    ]
+  },
+  {
+    "bundle_code": "1h_fire_staff_mists_and_corrupted_dungeons_pvp_build",
+    "bundle_name": "1H Fire Staff Mists & Corrupted Dungeons PvP Build",
+    "items": [
+      {
+        "name": "Elder's Fire Staff",
+        "code": "T8_MAIN_FIRESTAFF"
+      },
+      {
+        "name": "Rosalia's Diary",
+        "code": "T8_OFF_BOOK"
+      },
+      {
+        "name": "Elder's Hunter Hood",
+        "code": "T8_HEAD_LEATHER_SET2"
+      },
+      {
+        "name": "Elder's Keeper Cape",
+        "code": "T8_CAPEITEM_KEEPER"
+      },
+      {
+        "name": "Elder's Cleric Robe",
+        "code": "T8_ARMOR_CLOTH_SET2"
+      },
+      {
+        "name": "Elder's Soldier Boots",
+        "code": "T8_SHOES_PLATE_SET1"
+      }
+    ]
+  },
+  {
+    "bundle_code": "2h_crossbow_open_world_and_mists_pvp_build",
+    "bundle_name": "2H Crossbow Open World & Mists PvP Build",
+    "items": [
+      {
+        "name": "Elder's Crossbow",
+        "code": "T8_2H_CROSSBOW"
+      },
+      {
+        "name": "Elder's Guardian Helmet",
+        "code": "T8_HEAD_PLATE_SET3"
+      },
+      {
+        "name": "Elder's Keeper Cape",
+        "code": "T8_CAPEITEM_KEEPER"
+      },
+      {
+        "name": "Elder's Cleric Robe",
+        "code": "T8_ARMOR_CLOTH_SET2"
+      },
+      {
+        "name": "Elder's Soldier Boots",
+        "code": "T8_SHOES_PLATE_SET1"
+      }
+    ]
+  },
+  {
+    "bundle_code": "arclight_blasters_pvp_build",
+    "bundle_name": "Arclight Blasters PvP Build",
+    "items": [
+      {
+        "name": "Elder's Arclight Blasters",
+        "code": "T8_2H_DUALCROSSBOW_CRYSTAL"
+      },
+      {
+        "name": "Elder's Hunter Hood",
+        "code": "T8_HEAD_LEATHER_SET2"
+      },
+      {
+        "name": "Elder's Undead Cape",
+        "code": "T8_CAPEITEM_UNDEAD"
+      },
+      {
+        "name": "Elder's Feyscale Robe",
+        "code": "T8_ARMOR_CLOTH_FEY"
+      },
+      {
+        "name": "Elder's Soldier Boots",
+        "code": "T8_SHOES_PLATE_SET1"
+      }
+    ]
+  },
+  {
+    "bundle_code": "boltcasters_solo_pvp_build",
+    "bundle_name": "Boltcasters Solo PvP Build",
+    "items": [
+      {
+        "name": "Elder's Boltcasters",
+        "code": "T8_2H_DUALCROSSBOW_HELL"
+      },
+      {
+        "name": "Elder's Harvester Cap",
+        "code": "T8_HEAD_GATHERER_FIBER"
+      },
+      {
+        "name": "Elder's Martlock Cape",
+        "code": "T8_CAPEITEM_FW_MARTLOCK"
+      },
+      {
+        "name": "Elder's Cleric Robe",
+        "code": "T8_ARMOR_CLOTH_SET2"
+      },
+      {
+        "name": "Elder's Soldier Boots",
+        "code": "T8_SHOES_PLATE_SET1"
+      }
+    ]
+  },
+  {
+    "bundle_code": "bow_solo_mists_and_corrupted_dungeons_pvp_build",
+    "bundle_name": "Bow Solo Mists & Corrupted Dungeons PvP Build",
+    "items": [
+      {
+        "name": "Elder's Bow",
+        "code": "T8_2H_BOW"
+      },
+      {
+        "name": "Elder's Hunter Hood",
+        "code": "T8_HEAD_LEATHER_SET2"
+      },
+      {
+        "name": "Elder's Thetford Cape",
+        "code": "T8_CAPEITEM_FW_THETFORD"
+      },
+      {
+        "name": "Elder's Mercenary Jacket",
+        "code": "T8_ARMOR_LEATHER_SET1"
+      },
+      {
+        "name": "Elder's Knight Boots",
+        "code": "T8_SHOES_PLATE_SET2"
+      }
+    ]
+  },
+  {
+    "bundle_code": "bow_of_badon_solo_mists_and_corrupted_dungeons_pvp_build",
+    "bundle_name": "Bow of Badon Solo Mists & Corrupted Dungeons PvP Build",
+    "items": [
+      {
+        "name": "Elder's Bow of Badon",
+        "code": "T8_2H_BOW_KEEPER"
+      },
+      {
+        "name": "Elder's Cowl of Purity",
+        "code": "T8_HEAD_CLOTH_AVALON"
+      },
+      {
+        "name": "Elder's Undead Cape",
+        "code": "T8_CAPEITEM_UNDEAD"
+      },
+      {
+        "name": "Elder's Assassin Jacket",
+        "code": "T8_ARMOR_LEATHER_SET3"
+      },
+      {
+        "name": "Elder's Soldier Boots",
+        "code": "T8_SHOES_PLATE_SET1"
+      }
+    ]
+  },
+  {
+    "bundle_code": "cursed_skull_solo_pvp_build",
+    "bundle_name": "Cursed Skull Solo PvP Build",
+    "items": [
+      {
+        "name": "Elder's Cursed Skull",
+        "code": "T8_2H_SKULLORB_HELL"
+      },
+      {
+        "name": "Elder's Hunter Hood",
+        "code": "T8_HEAD_LEATHER_SET2"
+      },
+      {
+        "name": "Elder's Lymhurst Cape",
+        "code": "T8_CAPEITEM_FW_LYMHURST"
+      },
+      {
+        "name": "Elder's Mercenary Jacket",
+        "code": "T8_ARMOR_LEATHER_SET1"
+      },
+      {
+        "name": "Elder's Assassin Shoes",
+        "code": "T8_SHOES_LEATHER_SET3"
+      }
+    ]
+  },
+  {
+    "bundle_code": "great_cursed_staff_solo_pvp_build",
+    "bundle_name": "Great Cursed Staff Solo PvP Build",
+    "items": [
+      {
+        "name": "Elder's Great Cursed Staff",
+        "code": "T8_2H_CURSEDSTAFF"
+      },
+      {
+        "name": "Elder's Hunter Hood",
+        "code": "T8_HEAD_LEATHER_SET2"
+      },
+      {
+        "name": "Elder's Caerleon Cape",
+        "code": "T8_CAPEITEM_FW_CAERLEON"
+      },
+      {
+        "name": "Elder's Assassin Jacket",
+        "code": "T8_ARMOR_LEATHER_SET3"
+      },
+      {
+        "name": "Elder's Soldier Boots",
+        "code": "T8_SHOES_PLATE_SET1"
+      }
+    ]
+  },
+  {
+    "bundle_code": "light_crossbow_open_world_pvp_build",
+    "bundle_name": "Light Crossbow Open World PvP Build",
+    "items": [
+      {
+        "name": "Elder's Light Crossbow",
+        "code": "T8_MAIN_1HCROSSBOW"
+      },
+      {
+        "name": "Elder's Mistcaller",
+        "code": "T8_OFF_HORN_KEEPER"
+      },
+      {
+        "name": "Elder's Guardian Helmet",
+        "code": "T8_HEAD_PLATE_SET3"
+      },
+      {
+        "name": "Elder's Martlock Cape",
+        "code": "T8_CAPEITEM_FW_MARTLOCK"
+      },
+      {
+        "name": "Elder's Cleric Robe",
+        "code": "T8_ARMOR_CLOTH_SET2"
+      },
+      {
+        "name": "Elder's Soldier Boots",
+        "code": "T8_SHOES_PLATE_SET1"
+      }
+    ]
+  },
+  {
+    "bundle_code": "skystrider_bow_pvp_build",
+    "bundle_name": "Skystrider Bow PvP Build",
+    "items": [
+      {
+        "name": "Elder's Skystrider Bow",
+        "code": "T8_2H_BOW_CRYSTAL"
+      },
+      {
+        "name": "Elder's Cowl of Purity",
+        "code": "T8_HEAD_CLOTH_AVALON"
+      },
+      {
+        "name": "Elder's Undead Cape",
+        "code": "T8_CAPEITEM_UNDEAD"
+      },
+      {
+        "name": "Elder's Assassin Jacket",
+        "code": "T8_ARMOR_LEATHER_SET3"
+      },
+      {
+        "name": "Elder's Soldier Boots",
+        "code": "T8_SHOES_PLATE_SET1"
+      }
+    ]
+  },
+  {
+    "bundle_code": "blight_staff_group_pve_healer_build",
+    "bundle_name": "Blight Staff Group PvE Healer Build",
+    "items": [
+      {
+        "name": "Elder's Blight Staff",
+        "code": "T8_2H_NATURESTAFF_HELL"
+      },
+      {
+        "name": "Elder's Graveguard Helmet",
+        "code": "T8_HEAD_PLATE_UNDEAD"
+      },
+      {
+        "name": "Elder's Lymhurst Cape",
+        "code": "T8_CAPEITEM_FW_LYMHURST"
+      },
+      {
+        "name": "Elder's Royal Robe",
+        "code": "T8_ARMOR_CLOTH_ROYAL"
+      },
+      {
+        "name": "Elder's Shoes of Tenacity",
+        "code": "T8_SHOES_LEATHER_AVALON"
+      }
+    ]
+  },
+  {
+    "bundle_code": "hallowfall_healer_group_pve_build",
+    "bundle_name": "Hallowfall Healer Group PvE Build",
+    "items": [
+      {
+        "name": "Elder's Hallowfall",
+        "code": "T8_MAIN_HOLYSTAFF_AVALON"
+      },
+      {
+        "name": "Elder's Celestial Censer",
+        "code": "T8_OFF_CENSER_AVALON"
+      },
+      {
+        "name": "Elder's Graveguard Helmet",
+        "code": "T8_HEAD_PLATE_UNDEAD"
+      },
+      {
+        "name": "Elder's Lymhurst Cape",
+        "code": "T8_CAPEITEM_FW_LYMHURST"
+      },
+      {
+        "name": "Elder's Royal Robe",
+        "code": "T8_ARMOR_CLOTH_ROYAL"
+      },
+      {
+        "name": "Elder's Shoes of Tenacity",
+        "code": "T8_SHOES_LEATHER_AVALON"
+      }
+    ]
+  },
+  {
+    "bundle_code": "1h_dagger_dps_group_pve_build",
+    "bundle_name": "1H Dagger DPS Group PvE Build",
+    "items": [
+      {
+        "name": "Elder's Dagger",
+        "code": "T8_MAIN_DAGGER"
+      },
+      {
+        "name": "Elder's Cryptcandle",
+        "code": "T8_OFF_LAMP_UNDEAD"
+      },
+      {
+        "name": "Elder's Stalker Hood",
+        "code": "T8_HEAD_LEATHER_MORGANA"
+      },
+      {
+        "name": "Elder's Morgana Cape",
+        "code": "T8_CAPEITEM_MORGANA"
+      },
+      {
+        "name": "Elder's Specter Jacket",
+        "code": "T8_ARMOR_LEATHER_UNDEAD"
+      },
+      {
+        "name": "lder's Shoes of Tenacity",
+        "code": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "bundle_code": "battleaxe_dungeon_pve_build",
+    "bundle_name": "Battleaxe Dungeon PvE Build",
+    "items": [
+      {
+        "name": "Elder's Battleaxe",
+        "code": "T8_MAIN_AXE"
+      },
+      {
+        "name": "Elder's Muisak",
+        "code": "T8_OFF_DEMONSKULL_HELL"
+      },
+      {
+        "name": "Elder's Scholar Cowl",
+        "code": "T8_HEAD_CLOTH_SET1"
+      },
+      {
+        "name": "Elder's Thetford Cape",
+        "code": "T8_CAPEITEM_FW_THETFORD"
+      },
+      {
+        "name": "Elder's Stalker Jacket",
+        "code": "T8_ARMOR_LEATHER_MORGANA"
+      },
+      {
+        "name": "Elder's Scholar Sandals",
+        "code": "T8_SHOES_CLOTH_SET1"
+      }
+    ]
+  },
+  {
+    "bundle_code": "pike_solo_pvp_build",
+    "bundle_name": "Pike Solo PvP Build",
+    "items": [
+      {
+        "name": "Elder's Pike",
+        "code": "T8_2H_SPEAR"
+      },
+      {
+        "name": "Elder's Stalker Hood",
+        "code": "T8_HEAD_LEATHER_MORGANA"
+      },
+      {
+        "name": "Elder's Keeper Cape",
+        "code": "T8_CAPEITEM_KEEPER"
+      },
+      {
+        "name": "Elder's Mage Robe",
+        "code": "T8_ARMOR_CLOTH_SET3"
+      },
+      {
+        "name": "Elder's Knight Boots",
+        "code": "T8_SHOES_PLATE_SET2"
+      }
+    ]
+  },
+  {
+    "bundle_code": "quarter_staff_solo_pvp_build",
+    "bundle_name": "Quarter Staff Solo PvP Build",
+    "items": [
+      {
+        "name": "Elder's Quarterstaff",
+        "code": "T8_2H_QUARTERSTAFF"
+      },
+      {
+        "name": "Elder's Cultist Cowl",
+        "code": "T8_HEAD_CLOTH_MORGANA"
+      },
+      {
+        "name": "Elder's Avalonian Cape",
+        "code": "T8_CAPEITEM_AVALON"
+      },
+      {
+        "name": "Elder's Stalker Jacket",
+        "code": "T8_ARMOR_LEATHER_MORGANA"
+      },
+      {
+        "name": "Elder's Scholar Sandals",
+        "code": "T8_SHOES_CLOTH_SET1"
+      }
+    ]
+  },
+  {
+    "bundle_code": "realmbreaker_group_pve_build",
+    "bundle_name": "Realmbreaker Group PvE Build",
+    "items": [
+      {
+        "name": "Elder's Realmbreaker",
+        "code": "T8_2H_AXE_AVALON"
+      },
+      {
+        "name": "Elder's Stalker Hood",
+        "code": "T8_HEAD_LEATHER_MORGANA"
+      },
+      {
+        "name": "Elder's Lymhurst Cape",
+        "code": "T8_CAPEITEM_FW_LYMHURST"
+      },
+      {
+        "name": "Elder's Royal Armor",
+        "code": "T8_ARMOR_PLATE_ROYAL"
+      },
+      {
+        "name": "lder's Cultist Sandals",
+        "code": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "bundle_code": "spiked_gauntlets_solo_pve_build",
+    "bundle_name": "Spiked Gauntlets Solo PvE Build",
+    "items": [
+      {
+        "name": "Elder's Spiked Gauntlets",
+        "code": "T8_2H_KNUCKLES_SET3"
+      },
+      {
+        "name": "Elder's Mage Cowl",
+        "code": "T8_HEAD_CLOTH_SET3"
+      },
+      {
+        "name": "Elder's Avalonian Cape",
+        "code": "T8_CAPEITEM_AVALON"
+      },
+      {
+        "name": "Elder's Cultist Robe",
+        "code": "T8_ARMOR_CLOTH_MORGANA"
+      },
+      {
+        "name": "Elder's Assassin Shoes",
+        "code": "T8_SHOES_LEATHER_SET3"
+      }
+    ]
+  },
+  {
+    "bundle_code": "the_hand_of_khor_greataxe_dungeon_pve_build",
+    "bundle_name": "The Hand of Khor Greataxe Dungeon PvE Build",
+    "items": [
+      {
+        "name": "The Hand of Khor",
+        "code": "T8_2H_AXE"
+      },
+      {
+        "name": "Elder's Scholar Cowl",
+        "code": "T8_HEAD_CLOTH_SET1"
+      },
+      {
+        "name": "Elder's Thetford Cape",
+        "code": "T8_CAPEITEM_FW_THETFORD"
+      },
+      {
+        "name": "Elder's Stalker Jacket",
+        "code": "T8_ARMOR_LEATHER_MORGANA"
+      },
+      {
+        "name": "Elder's Scholar Sandals",
+        "code": "T8_SHOES_CLOTH_SET1"
+      }
+    ]
+  },
+  {
+    "bundle_code": "1h_arcane_staff_solo_pvp_build",
+    "bundle_name": "1H Arcane Staff Solo PvP Build",
+    "items": [
+      {
+        "name": "Elder's Arcane Staff",
+        "code": "T8_MAIN_ARCANESTAFF"
+      },
+      {
+        "name": "Elder's Muisak",
+        "code": "T8_OFF_DEMONSKULL_HELL"
+      },
+      {
+        "name": "Elder's Hunter Hood",
+        "code": "T8_HEAD_LEATHER_SET2"
+      },
+      {
+        "name": "Elder's Thetford Cape",
+        "code": "T8_CAPEITEM_FW_THETFORD"
+      },
+      {
+        "name": "Elder's Mercenary Jacket",
+        "code": "T8_ARMOR_LEATHER_SET1"
+      },
+      {
+        "name": "Elder's Soldier Boots",
+        "code": "T8_SHOES_PLATE_SET1"
+      }
+    ]
+  },
+  {
+    "bundle_code": "blazing_staff_group_pve_build",
+    "bundle_name": "Blazing Staff Group PvE Build",
+    "items": [
+      {
+        "name": "Elder's Blazing Staff",
+        "code": "T8_2H_INFERNOSTAFF_MORGANA"
+      },
+      {
+        "name": "Elder's Assassin Hood",
+        "code": "T8_HEAD_LEATHER_SET3"
+      },
+      {
+        "name": "Elder's Demon Cape",
+        "code": "T8_CAPEITEM_DEMON"
+      },
+      {
+        "name": "Elder's Royal Robe",
+        "code": "T8_ARMOR_CLOTH_ROYAL"
+      },
+      {
+        "name": "Elder's Shoes of Tenacity",
+        "code": "T8_SHOES_LEATHER_AVALON"
+      }
+    ]
+  },
+  {
+    "bundle_code": "bow_group_pve_build",
+    "bundle_name": "Bow Group PvE Build",
+    "items": [
+      {
+        "name": "Elder's Bow",
+        "code": "T8_2H_BOW"
+      },
+      {
+        "name": "Elder's Specter Hood",
+        "code": "T8_HEAD_LEATHER_UNDEAD"
+      },
+      {
+        "name": "Elder's Morgana Cape",
+        "code": "T8_CAPEITEM_MORGANA"
+      },
+      {
+        "name": "Elder's Royal Jacket",
+        "code": "T8_ARMOR_LEATHER_ROYAL"
+      },
+      {
+        "name": "Elder's Shoes of Tenacity",
+        "code": "T8_SHOES_LEATHER_AVALON"
+      }
+    ]
+  },
+  {
+    "bundle_code": "chillhowl_group_pve_build",
+    "bundle_name": "Chillhowl Group PvE Build",
+    "items": [
+      {
+        "name": "Elder's Chillhowl",
+        "code": "T8_MAIN_FROSTSTAFF_AVALON"
+      },
+      {
+        "name": "Elder's Cryptcandle",
+        "code": "T8_OFF_LAMP_UNDEAD"
+      },
+      {
+        "name": "Elder's Royal Cowl",
+        "code": "T8_HEAD_CLOTH_ROYAL"
+      },
+      {
+        "name": "Elder's Morgana Cape",
+        "code": "T8_CAPEITEM_MORGANA"
+      },
+      {
+        "name": "Elder's Royal Robe",
+        "code": "T8_ARMOR_CLOTH_ROYAL"
+      },
+      {
+        "name": "Elder's Shoes of Tenacity",
+        "code": "T8_SHOES_LEATHER_AVALON"
+      }
+    ]
+  },
+  {
+    "bundle_code": "great_frost_staff_solo_pvp_build",
+    "bundle_name": "Great Frost Staff Solo PvP Build",
+    "items": [
+      {
+        "name": "Elder's Great Frost Staff",
+        "code": "T8_2H_FROSTSTAFF"
+      },
+      {
+        "name": "Elder's Hunter Hood",
+        "code": "T8_HEAD_LEATHER_SET2"
+      },
+      {
+        "name": "Elder's Undead Cape",
+        "code": "T8_CAPEITEM_UNDEAD"
+      },
+      {
+        "name": "Elder's Assassin Jacket",
+        "code": "T8_ARMOR_LEATHER_SET3"
+      },
+      {
+        "name": "Elder's Soldier Boots",
+        "code": "T8_SHOES_PLATE_SET1"
+      }
+    ]
+  },
+  {
+    "bundle_code": "infernal_staff_solo_pvp_build",
+    "bundle_name": "Infernal Staff Solo PvP Build",
+    "items": [
+      {
+        "name": "Elder's Infernal Staff",
+        "code": "T8_2H_INFERNOSTAFF"
+      },
+      {
+        "name": "Elder's Hunter Hood",
+        "code": "T8_HEAD_LEATHER_SET2"
+      },
+      {
+        "name": "Elder's Morgana Cape",
+        "code": "T8_CAPEITEM_MORGANA"
+      },
+      {
+        "name": "Elder's Cleric Robe",
+        "code": "T8_ARMOR_CLOTH_SET2"
+      },
+      {
+        "name": "Elder's Guardian Boots",
+        "code": "T8_SHOES_PLATE_SET3"
+      }
+    ]
+  },
+  {
+    "bundle_code": "light_crossbow_group_pve_build",
+    "bundle_name": "Light Crossbow Group PvE Build",
+    "items": [
+      {
+        "name": "Elder's Light Crossbow",
+        "code": "T8_MAIN_1HCROSSBOW"
+      },
+      {
+        "name": "Elder's Cryptcandle",
+        "code": "T8_OFF_LAMP_UNDEAD"
+      },
+      {
+        "name": "Elder's Royal Cowl",
+        "code": "T8_HEAD_CLOTH_ROYAL"
+      },
+      {
+        "name": "Elder's Demon Cape",
+        "code": "T8_CAPEITEM_DEMON"
+      },
+      {
+        "name": "Elder's Druid Robe",
+        "code": "T8_ARMOR_CLOTH_KEEPER"
+      },
+      {
+        "name": "Elder's Shoes of Tenacity",
+        "code": "T8_SHOES_LEATHER_AVALON"
+      }
+    ]
+  },
+  {
+    "bundle_code": "longbow_group_pve_build",
+    "bundle_name": "Longbow Group PvE Build",
+    "items": [
+      {
+        "name": "Elder's Longbow",
+        "code": "T8_2H_LONGBOW"
+      },
+      {
+        "name": "Elder's Specter Hood",
+        "code": "T8_HEAD_LEATHER_UNDEAD"
+      },
+      {
+        "name": "Elder's Thetford Cape",
+        "code": "T8_CAPEITEM_FW_THETFORD"
+      },
+      {
+        "name": "Elder's Royal Jacket",
+        "code": "T8_ARMOR_LEATHER_ROYAL"
+      },
+      {
+        "name": "Elder's Shoes of Tenacity",
+        "code": "T8_SHOES_LEATHER_AVALON"
+      }
+    ]
+  },
+  {
+    "bundle_code": "rotcaller_staff_pve_build",
+    "bundle_name": "Rotcaller Staff PvE Build",
+    "items": [
+      {
+        "name": "Elder's Rotcaller Staff",
+        "code": "T8_MAIN_CURSEDSTAFF_CRYSTAL"
+      },
+      {
+        "name": "Elder's Cryptcandle",
+        "code": "T8_OFF_LAMP_UNDEAD"
+      },
+      {
+        "name": "Elder's Royal Cowl",
+        "code": "T8_HEAD_CLOTH_ROYAL"
+      },
+      {
+        "name": "Elder's Demon Cape",
+        "code": "T8_CAPEITEM_DEMON"
+      },
+      {
+        "name": "Elder's Royal Robe",
+        "code": "T8_ARMOR_CLOTH_ROYAL"
+      },
+      {
+        "name": "Elder's Shoes of Tenacity",
+        "code": "T8_SHOES_LEATHER_AVALON"
+      }
+    ]
+  },
+  {
+    "bundle_code": "shadowcaller_dps_group_pve_build",
+    "bundle_name": "Shadowcaller DPS Group PvE Build",
+    "items": [
+      {
+        "name": "Elder's Shadowcaller",
+        "code": "T8_MAIN_CURSEDSTAFF_AVALON"
+      },
+      {
+        "name": "Elder's Cryptcandle",
+        "code": "T8_OFF_LAMP_UNDEAD"
+      },
+      {
+        "name": "Elder's Stalker Hood",
+        "code": "T8_HEAD_LEATHER_MORGANA"
+      },
+      {
+        "name": "Elder's Demon Cape",
+        "code": "T8_CAPEITEM_DEMON"
+      },
+      {
+        "name": "Elder's Specter Jacket",
+        "code": "T8_ARMOR_LEATHER_UNDEAD"
+      },
+      {
+        "name": "Elder's Shoes of Tenacity",
+        "code": "T8_SHOES_LEATHER_AVALON"
+      }
+    ]
+  },
+  {
+    "bundle_code": "shadowcaller_pve_build",
+    "bundle_name": "Shadowcaller PvE Build",
+    "items": [
+      {
+        "name": "Elder's Shadowcaller",
+        "code": "T8_MAIN_CURSEDSTAFF_AVALON"
+      },
+      {
+        "name": "Elder's Muisak",
+        "code": "T8_OFF_DEMONSKULL_HELL"
+      },
+      {
+        "name": "Elder's Scholar Cowl",
+        "code": "T8_HEAD_CLOTH_SET1"
+      },
+      {
+        "name": "Elder's Avalonian Cape",
+        "code": "T8_CAPEITEM_AVALON"
+      },
+      {
+        "name": "Elder's Mercenary Jacket",
+        "code": "T8_ARMOR_LEATHER_SET1"
+      },
+      {
+        "name": "Elder's Soldier Boots",
+        "code": "T8_SHOES_PLATE_SET1"
+      }
+    ]
+  },
+  {
+    "bundle_code": "shadowcaller_support_group_pve_build",
+    "bundle_name": "Shadowcaller Support Group PvE Build",
+    "items": [
+      {
+        "name": "Elder's Shadowcaller",
+        "code": "T8_MAIN_CURSEDSTAFF_AVALON"
+      },
+      {
+        "name": "Elder's Mistcaller",
+        "code": "T8_OFF_HORN_KEEPER"
+      },
+      {
+        "name": "Elder's Specter Hood",
+        "code": "T8_HEAD_LEATHER_UNDEAD"
+      },
+      {
+        "name": "Elder's Lymhurst Cape",
+        "code": "T8_CAPEITEM_FW_LYMHURST"
+      },
+      {
+        "name": "Elder's Royal Jacket",
+        "code": "T8_ARMOR_LEATHER_ROYAL"
+      },
+      {
+        "name": "Elder's Cultist Sandals",
+        "code": "T8_SHOES_CLOTH_MORGANA"
+      }
+    ]
+  },
+  {
+    "bundle_code": "vendettas_wrath_staff_solo_dungeon_pve_build",
+    "bundle_name": "Vendetta's Wrath Staff Solo Dungeon PvE Build",
+    "items": [
+      {
+        "name": "Vendetta's Wrath",
+        "code": "T8_2H_FIRESTAFF"
+      },
+      {
+        "name": "Elder's Scholar Cowl",
+        "code": "T8_HEAD_CLOTH_SET1"
+      },
+      {
+        "name": "Elder's Thetford Cape",
+        "code": "T8_CAPEITEM_FW_THETFORD"
+      },
+      {
+        "name": "Elder's Stalker Jacket",
+        "code": "T8_ARMOR_LEATHER_MORGANA"
+      },
+      {
+        "name": "Elder's Soldier Boots",
+        "code": "T8_SHOES_PLATE_SET1"
+      }
+    ]
+  },
+  {
+    "bundle_code": "vendettas_wrath_staff_solo_pvp_build",
+    "bundle_name": "Vendetta's Wrath Staff Solo PvP Build",
+    "items": [
+      {
+        "name": "Vendetta's Wrath",
+        "code": "T8_2H_FIRESTAFF"
+      },
+      {
+        "name": "Elder's Hunter Hood",
+        "code": "T8_HEAD_LEATHER_SET2"
+      },
+      {
+        "name": "Elder's Lymhurst Cape",
+        "code": "T8_CAPEITEM_FW_LYMHURST"
+      },
+      {
+        "name": "Elder's Cleric Robe",
+        "code": "T8_ARMOR_CLOTH_SET2"
+      },
+      {
+        "name": "Elder's Soldier Boots",
+        "code": "T8_SHOES_PLATE_SET1"
+      }
+    ]
+  },
+  {
+    "bundle_code": "warbow_solo_mists_and_corrupted_dungeons_build",
+    "bundle_name": "Warbow Solo Mists & Corrupted Dungeons Build",
+    "items": [
+      {
+        "name": "Elder's Warbow",
+        "code": "T8_2H_WARBOW"
+      },
+      {
+        "name": "Elder's Cowl of Purity",
+        "code": "T8_HEAD_CLOTH_AVALON"
+      },
+      {
+        "name": "Elder's Undead Cape",
+        "code": "T8_CAPEITEM_UNDEAD"
+      },
+      {
+        "name": "Elder's Assassin Jacket",
+        "code": "T8_ARMOR_LEATHER_SET3"
+      },
+      {
+        "name": "Elder's Soldier Boots",
+        "code": "T8_SHOES_PLATE_SET1"
+      }
+    ]
+  },
+  {
+    "bundle_code": "weeping_repeater_group_pve_build",
+    "bundle_name": "Weeping Repeater Group PvE Build",
+    "items": [
+      {
+        "name": "Elder's Weeping Repeater",
+        "code": "T8_2H_REPEATINGCROSSBOW_UNDEAD"
+      },
+      {
+        "name": "Elder's Royal Cowl",
+        "code": "T8_HEAD_CLOTH_ROYAL"
+      },
+      {
+        "name": "Elder's Demon Cape",
+        "code": "T8_CAPEITEM_DEMON"
+      },
+      {
+        "name": "Elder's Druid Robe",
+        "code": "T8_ARMOR_CLOTH_KEEPER"
+      },
+      {
+        "name": "Elder's Shoes of Tenacity",
+        "code": "T8_SHOES_LEATHER_AVALON"
+      }
+    ]
+  },
+  {
+    "bundle_code": "wildfire_staff_group_pve_build",
+    "bundle_name": "Wildfire Staff Group PvE Build",
+    "items": [
+      {
+        "name": "Elder's Wildfire Staff",
+        "code": "T8_MAIN_FIRESTAFF_KEEPER"
+      },
+      {
+        "name": "Elder's Cryptcandle",
+        "code": "T8_OFF_LAMP_UNDEAD"
+      },
+      {
+        "name": "Elder's Royal Cowl",
+        "code": "T8_HEAD_CLOTH_ROYAL"
+      },
+      {
+        "name": "Elder's Morgana Cape",
+        "code": "T8_CAPEITEM_MORGANA"
+      },
+      {
+        "name": "Elder's Druid Robe",
+        "code": "T8_ARMOR_CLOTH_KEEPER"
+      },
+      {
+        "name": "Elder's Shoes of Tenacity",
+        "code": "T8_SHOES_LEATHER_AVALON"
+      }
+    ]
+  },
+  {
+    "bundle_code": "wildfire_staff_open_world_and_mists_pvp_build",
+    "bundle_name": "Wildfire Staff Open World & Mists PvP Build",
+    "items": [
+      {
+        "name": "Elder's Wildfire Staff",
+        "code": "T8_MAIN_FIRESTAFF_KEEPER"
+      },
+      {
+        "name": "Rosalia's Diary",
+        "code": "T8_OFF_BOOK"
+      },
+      {
+        "name": "Elder's Hunter Hood",
+        "code": "T8_HEAD_LEATHER_SET2"
+      },
+      {
+        "name": "Elder's Keeper Cape",
+        "code": "T8_CAPEITEM_KEEPER"
+      },
+      {
+        "name": "Elder's Cleric Robe",
+        "code": "T8_ARMOR_CLOTH_SET2"
+      },
+      {
+        "name": "Elder's Soldier Boots",
+        "code": "T8_SHOES_PLATE_SET1"
+      }
+    ]
+  },
+  {
+    "bundle_code": "witchwork_staff_group_pve_build",
+    "bundle_name": "Witchwork Staff Group PvE Build",
+    "items": [
+      {
+        "name": "Elder's Witchwork Staff",
+        "code": "T8_MAIN_ARCANESTAFF_UNDEAD"
+      },
+      {
+        "name": "Elder's Cryptcandle",
+        "code": "T8_OFF_LAMP_UNDEAD"
+      },
+      {
+        "name": "Elder's Royal Cowl",
+        "code": "T8_HEAD_CLOTH_ROYAL"
+      },
+      {
+        "name": "Elder's Morgana Cape",
+        "code": "T8_CAPEITEM_MORGANA"
+      },
+      {
+        "name": "Elder's Royal Robe",
+        "code": "T8_ARMOR_CLOTH_ROYAL"
+      },
+      {
+        "name": "Elder's Shoes of Tenacity",
+        "code": "T8_SHOES_LEATHER_AVALON"
+      }
+    ]
+  },
+  {
+    "bundle_code": "incubus_mace_pve_build",
+    "bundle_name": "Incubus Mace PvE Build",
+    "items": [
+      {
+        "name": "Elder's Incubus Mace",
+        "code": "T8_MAIN_MACE_HELL"
+      },
+      {
+        "name": "Elder's Sarcophagus",
+        "code": "T8_OFF_TOWERSHIELD_UNDEAD"
+      },
+      {
+        "name": "Elder's Assassin Hood",
+        "code": "T8_HEAD_LEATHER_SET3"
+      },
+      {
+        "name": "Elder's Martlock Cape",
+        "code": "T8_CAPEITEM_FW_MARTLOCK"
+      },
+      {
+        "name": "Elder's Guardian Armor",
+        "code": "T8_ARMOR_PLATE_SET3"
+      },
+      {
+        "name": "Elder's Royal Shoes",
+        "code": "T8_SHOES_LEATHER_ROYAL"
+      }
+    ]
+  },
+  {
+    "bundle_code": "bear_paws_ganking_pvp_build",
+    "bundle_name": "Bear Paws Ganking PvP Build",
+    "items": [
+      {
+        "name": "Elder's Bear Paws",
+        "code": "T8_2H_DUALAXE_KEEPER"
+      },
+      {
+        "name": "Elder's Fiend Cowl",
+        "code": "T8_HEAD_CLOTH_HELL"
+      },
+      {
+        "name": "Elder's Thetford Cape",
+        "code": "T8_CAPEITEM_FW_THETFORD"
+      },
+      {
+        "name": "Elder's Assassin Jacket",
+        "code": "T8_ARMOR_LEATHER_SET3"
+      },
+      {
+        "name": "Elder's Royal Sandals",
+        "code": "T8_SHOES_CLOTH_ROYAL"
+      }
+    ]
+  },
+  {
+    "bundle_code": "claws_ganking_pvp_build",
+    "bundle_name": "Claws Ganking PvP Build",
+    "items": [
+      {
+        "name": "Elder's Claws",
+        "code": "T8_2H_CLAWPAIR"
+      },
+      {
+        "name": "Elder's Fiend Cowl",
+        "code": "T8_HEAD_CLOTH_HELL"
+      },
+      {
+        "name": "Elder's Demon Cape",
+        "code": "T8_CAPEITEM_DEMON"
+      },
+      {
+        "name": "Elder's Assassin Jacket",
+        "code": "T8_ARMOR_LEATHER_SET3"
+      },
+      {
+        "name": "Elder's Royal Sandals",
+        "code": "T8_SHOES_CLOTH_ROYAL"
+      }
+    ]
+  },
+  {
+    "bundle_code": "1h_frost_staff_ganking_build",
+    "bundle_name": "1H Frost Staff Ganking Build",
+    "items": [
+      {
+        "name": "Elder's Frost Staff",
+        "code": "T8_MAIN_FROSTSTAFF"
+      },
+      {
+        "name": "Elder's Mistcaller",
+        "code": "T8_OFF_HORN_KEEPER"
+      },
+      {
+        "name": "Elder's Fiend Cowl",
+        "code": "T8_HEAD_CLOTH_HELL"
+      },
+      {
+        "name": "Elder's Undead Cape",
+        "code": "T8_CAPEITEM_UNDEAD"
+      },
+      {
+        "name": "Elder's Graveguard Armor",
+        "code": "T8_ARMOR_PLATE_UNDEAD"
+      },
+      {
+        "name": "Elder's Soldier Boots",
+        "code": "T8_SHOES_PLATE_SET1"
+      }
+    ]
+  },
+  {
+    "bundle_code": "2h_crossbow_ganking_pvp_build",
+    "bundle_name": "2H Crossbow Ganking PvP Build",
+    "items": [
+      {
+        "name": "Elder's Crossbow",
+        "code": "T8_2H_CROSSBOW"
+      },
+      {
+        "name": "Elder's Demon Helmet",
+        "code": "T8_HEAD_PLATE_HELL"
+      },
+      {
+        "name": "Elder's Morgana Cape",
+        "code": "T8_CAPEITEM_MORGANA"
+      },
+      {
+        "name": "Elder's Scholar Robe",
+        "code": "T8_ARMOR_CLOTH_SET1"
+      },
+      {
+        "name": "Elder's Royal Sandals",
+        "code": "T8_SHOES_CLOTH_ROYAL"
+      }
+    ]
+  },
+  {
+    "bundle_code": "fiber_harvesting_build",
+    "bundle_name": "Fiber Harvesting Build",
+    "items": [
+      {
+        "name": "Elder's Bloodletter",
+        "code": "T8_MAIN_RAPIER_MORGANA"
+      },
+      {
+        "name": "Elder's Mistcaller",
+        "code": "T8_OFF_HORN_KEEPER"
+      },
+      {
+        "name": "Elder's Harvester Cap",
+        "code": "T8_HEAD_GATHERER_FIBER"
+      },
+      {
+        "name": "Elder's Undead Cape",
+        "code": "T8_CAPEITEM_UNDEAD"
+      },
+      {
+        "name": "Elder's Harvester Garb",
+        "code": "T8_ARMOR_GATHERER_FIBER"
+      },
+      {
+        "name": "Elder's Harvester Workboots",
+        "code": "T8_SHOES_GATHERER_FIBER"
+      }
+    ]
+  },
+  {
+    "bundle_code": "fisherman_gathering_build",
+    "bundle_name": "Fisherman Gathering Build",
+    "items": [
+      {
+        "name": "Elder's Bloodletter",
+        "code": "T8_MAIN_RAPIER_MORGANA"
+      },
+      {
+        "name": "Elder's Mistcaller",
+        "code": "T8_OFF_HORN_KEEPER"
+      },
+      {
+        "name": "Elder's Fisherman Cap",
+        "code": "T8_HEAD_GATHERER_FISH"
+      },
+      {
+        "name": "Elder's Undead Cape",
+        "code": "T8_CAPEITEM_UNDEAD"
+      },
+      {
+        "name": "Elder's Fisherman Garb",
+        "code": "T8_ARMOR_GATHERER_FISH"
+      },
+      {
+        "name": "Elder's Fisherman Workboots",
+        "code": "T8_SHOES_GATHERER_FISH"
+      }
+    ]
+  },
+  {
+    "bundle_code": "lumberjack_gathering_build",
+    "bundle_name": "Lumberjack Gathering Build",
+    "items": [
+      {
+        "name": "Elder's Double Bladed Staff",
+        "code": "T8_2H_DOUBLEBLADEDSTAFF"
+      },
+      {
+        "name": "Elder's Lumberjack Cap",
+        "code": "T8_HEAD_GATHERER_WOOD"
+      },
+      {
+        "name": "Elder's Undead Cape",
+        "code": "T8_CAPEITEM_UNDEAD"
+      },
+      {
+        "name": "Elder's Lumberjack Garb",
+        "code": "T8_ARMOR_GATHERER_WOOD"
+      },
+      {
+        "name": "Elder's Lumberjack Workboots",
+        "code": "T8_SHOES_GATHERER_WOOD"
+      }
+    ]
+  },
+  {
+    "bundle_code": "miner_gathering_build",
+    "bundle_name": "Miner Gathering Build",
+    "items": [
+      {
+        "name": "Elder's Double Bladed Staff",
+        "code": "T8_2H_DOUBLEBLADEDSTAFF"
+      },
+      {
+        "name": "Elder's Miner Cap",
+        "code": "T8_HEAD_GATHERER_ORE"
+      },
+      {
+        "name": "Elder's Undead Cape",
+        "code": "T8_CAPEITEM_UNDEAD"
+      },
+      {
+        "name": "Elder's Miner Garb",
+        "code": "T8_ARMOR_GATHERER_ORE"
+      },
+      {
+        "name": "Elder's Miner Workboots",
+        "code": "T8_SHOES_GATHERER_ORE"
+      }
+    ]
+  },
+  {
+    "bundle_code": "quarrier_gathering_build",
+    "bundle_name": "Quarrier Gathering Build",
+    "items": [
+      {
+        "name": "Elder's Double Bladed Staff",
+        "code": "T8_2H_DOUBLEBLADEDSTAFF"
+      },
+      {
+        "name": "Elder's Quarrier Cap",
+        "code": "T8_HEAD_GATHERER_ROCK"
+      },
+      {
+        "name": "Elder's Undead Cape",
+        "code": "T8_CAPEITEM_UNDEAD"
+      },
+      {
+        "name": "Elder's Quarrier Garb",
+        "code": "T8_ARMOR_GATHERER_ROCK"
+      },
+      {
+        "name": "Elder's Quarrier Workboots",
+        "code": "T8_SHOES_PLATE_GATHERER_STONE"
+      }
+    ]
+  },
+  {
+    "bundle_code": "skinning_gathering_build",
+    "bundle_name": "Skinning Gathering Build",
+    "items": [
+      {
+        "name": "Elder's Bloodletter",
+        "code": "T8_MAIN_RAPIER_MORGANA"
+      },
+      {
+        "name": "Elder's Mistcaller",
+        "code": "T8_OFF_HORN_KEEPER"
+      },
+      {
+        "name": "Elder's Skinner Cap",
+        "code": "T8_HEAD_GATHERER_HIDE"
+      },
+      {
+        "name": "Elder's Undead Cape",
+        "code": "T8_CAPEITEM_UNDEAD"
+      },
+      {
+        "name": "Elder's Skinner Garb",
+        "code": "T8_ARMOR_GATHERER_HIDE"
+      },
+      {
+        "name": "Elder's Skinner Workboots",
+        "code": "T8_SHOES_GATHERER_HIDE"
+      }
+    ]
+  },
+  {
+    "bundle_code": "small_scale_infernal_scythe_pvp_build",
+    "bundle_name": "Small Scale Infernal Scythe PvP Build",
+    "items": [
+      {
+        "name": "Elder's Infernal Scythe",
+        "code": "T8_2H_SCYTHE_HELL"
+      },
+      {
+        "name": "Elder's Scholar Cowl",
+        "code": "T8_HEAD_CLOTH_SET1"
+      },
+      {
+        "name": "Elder's Martlock Cape",
+        "code": "T8_CAPEITEM_FW_MARTLOCK"
+      },
+      {
+        "name": "Elder's Hellion Jacket",
+        "code": "T8_ARMOR_LEATHER_HELL"
+      },
+      {
+        "name": "Elder's Boots of Valor",
+        "code": "T8_SHOES_PLATE_AVALON"
+      }
+    ]
+  },
+  {
+    "bundle_code": "dawnsong_group_pvp_build",
+    "bundle_name": "Dawnsong Group PvP Build",
+    "items": [
+      {
+        "name": "Elder's Dawnsong",
+        "code": "T8_2H_FIRE_RINGPAIR_AVALON"
+      },
+      {
+        "name": "Elder's Helmet of Valor",
+        "code": "T8_HEAD_PLATE_AVALON"
+      },
+      {
+        "name": "Elder's Lymhurst Cape",
+        "code": "T8_CAPEITEM_FW_LYMHURST"
+      },
+      {
+        "name": "Elder's Feyscale Robe",
+        "code": "T8_ARMOR_CLOTH_FEY"
+      },
+      {
+        "name": "Elder's Scholar Sandals",
+        "code": "T8_SHOES_CLOTH_SET1"
+      }
+    ]
+  },
+  {
+    "bundle_code": "damnation_staff_zvz_pvp_build",
+    "bundle_name": "Damnation Staff ZvZ PvP Build",
+    "items": [
+      {
+        "name": "Elder's Damnation Staff",
+        "code": "T8_2H_CURSEDSTAFF_MORGANA"
+      },
+      {
+        "name": "Elder's Assassin Hood",
+        "code": "T8_HEAD_LEATHER_SET3"
+      },
+      {
+        "name": "Elder's Fort Sterling Cape",
+        "code": "T8_CAPEITEM_FW_FORTSTERLING"
+      },
+      {
+        "name": "Elder's Scholar Robe",
+        "code": "T8_ARMOR_CLOTH_SET1"
+      },
+      {
+        "name": "Elder's Scholar Sandals",
+        "code": "T8_SHOES_CLOTH_SET1"
+      }
+    ]
+  },
+  {
+    "bundle_code": "hand_of_justice_zvz_build",
+    "bundle_name": "Hand of Justice ZvZ Build",
+    "items": [
+      {
+        "name": "Elder's Hand of Justice",
+        "code": "T8_2H_HAMMER_AVALON"
+      },
+      {
+        "name": "Elder's Judicator Helmet",
+        "code": "T8_HEAD_PLATE_KEEPER"
+      },
+      {
+        "name": "Elder's Martlock Cape",
+        "code": "T8_CAPEITEM_FW_MARTLOCK"
+      },
+      {
+        "name": "Elder's Duskweaver Armor",
+        "code": "T8_ARMOR_PLATE_FEY"
+      },
+      {
+        "name": "Elder's Boots of Valor",
+        "code": "T8_SHOES_PLATE_AVALON"
+      }
+    ]
+  },
+  {
+    "bundle_code": "blight_staff_zvz_pvp_healer_build",
+    "bundle_name": "Blight Staff ZvZ PvP Healer Build",
+    "items": [
+      {
+        "name": "Elder's Blight Staff",
+        "code": "T8_2H_NATURESTAFF_HELL"
+      },
+      {
+        "name": "Elder's Assassin Hood",
+        "code": "T8_HEAD_LEATHER_SET3"
+      },
+      {
+        "name": "Elder's Lymhurst Cape",
+        "code": "T8_CAPEITEM_FW_LYMHURST"
+      },
+      {
+        "name": "Elder's Cleric Robe",
+        "code": "T8_ARMOR_CLOTH_SET2"
+      },
+      {
+        "name": "Elder's Scholar Sandals",
+        "code": "T8_SHOES_CLOTH_SET1"
+      }
+    ]
+  },
+  {
+    "bundle_code": "fallen_staff_zvz_pvp_build",
+    "bundle_name": "Fallen Staff ZvZ PvP Build",
+    "items": [
+      {
+        "name": "Elder's Fallen Staff",
+        "code": "T8_2H_HOLYSTAFF_HELL"
+      },
+      {
+        "name": "Elder's Knight Helmet",
+        "code": "T8_HEAD_PLATE_SET2"
+      },
+      {
+        "name": "Elder's Lymhurst Cape",
+        "code": "T8_CAPEITEM_FW_LYMHURST"
+      },
+      {
+        "name": "Elder's Cleric Robe",
+        "code": "T8_ARMOR_CLOTH_SET2"
+      },
+      {
+        "name": "Elder's Scholar Sandals",
+        "code": "T8_SHOES_CLOTH_SET1"
+      }
+    ]
+  },
+  {
+    "bundle_code": "rampant_staff_zvz_pvp_healer_build",
+    "bundle_name": "Rampant Staff ZvZ PvP Healer Build",
+    "items": [
+      {
+        "name": "Elder's Rampant Staff",
+        "code": "T8_2H_NATURESTAFF_KEEPER"
+      },
+      {
+        "name": "Elder's Assassin Hood",
+        "code": "T8_HEAD_LEATHER_SET3"
+      },
+      {
+        "name": "Elder's Lymhurst Cape",
+        "code": "T8_CAPEITEM_FW_LYMHURST"
+      },
+      {
+        "name": "Elder's Robe of Purity",
+        "code": "T8_ARMOR_CLOTH_AVALON"
+      },
+      {
+        "name": "Elder's Scholar Sandals",
+        "code": "T8_SHOES_CLOTH_SET1"
+      }
+    ]
+  },
+  {
+    "bundle_code": "bloodletter_zvz_pvp_build",
+    "bundle_name": "Bloodletter ZvZ PvP Build",
+    "items": [
+      {
+        "name": "Elder's Bloodletter",
+        "code": "T8_MAIN_RAPIER_MORGANA"
+      },
+      {
+        "name": "Elder's Taproot",
+        "code": "T8_OFF_TOTEM_KEEPER"
+      },
+      {
+        "name": "Elder's Assassin Hood",
+        "code": "T8_HEAD_LEATHER_SET3"
+      },
+      {
+        "name": "Elder's Undead Cape",
+        "code": "T8_CAPEITEM_UNDEAD"
+      },
+      {
+        "name": "Elder's Hellion Jacket",
+        "code": "T8_ARMOR_LEATHER_HELL"
+      },
+      {
+        "name": "Elder's Royal Sandals",
+        "code": "T8_SHOES_CLOTH_ROYAL"
+      }
+    ]
+  },
+  {
+    "bundle_code": "carrioncaller_zvz_pvp_build",
+    "bundle_name": "Carrioncaller ZvZ PvP Build",
+    "items": [
+      {
+        "name": "Elder's Carrioncaller",
+        "code": "T8_2H_HALBERD_MORGANA"
+      },
+      {
+        "name": "Elder's Assassin Hood",
+        "code": "T8_HEAD_LEATHER_SET3"
+      },
+      {
+        "name": "Elder's Martlock Cape",
+        "code": "T8_CAPEITEM_FW_MARTLOCK"
+      },
+      {
+        "name": "Elder's Royal Armor",
+        "code": "T8_ARMOR_PLATE_ROYAL"
+      },
+      {
+        "name": "Elder's Royal Sandals",
+        "code": "T8_SHOES_CLOTH_ROYAL"
+      }
+    ]
+  },
+  {
+    "bundle_code": "carving_sword_zvz_pvp_build",
+    "bundle_name": "Carving Sword ZvZ PvP Build",
+    "items": [
+      {
+        "name": "Elder's Carving Sword",
+        "code": "T8_2H_CLEAVER_HELL"
+      },
+      {
+        "name": "Elder's Judicator Helmet",
+        "code": "T8_HEAD_PLATE_KEEPER"
+      },
+      {
+        "name": "Elder's Martlock Cape",
+        "code": "T8_CAPEITEM_FW_MARTLOCK"
+      },
+      {
+        "name": "Elder's Hellion Jacket",
+        "code": "T8_ARMOR_LEATHER_HELL"
+      },
+      {
+        "name": "Elder's Scholar Sandals",
+        "code": "T8_SHOES_CLOTH_SET1"
+      }
+    ]
+  },
+  {
+    "bundle_code": "clarent_blade_zvz_pvp_build",
+    "bundle_name": "Clarent Blade ZvZ PvP Build",
+    "items": [
+      {
+        "name": "Elder's Clarent Blade",
+        "code": "T8_MAIN_SCIMITAR_MORGANA"
+      },
+      {
+        "name": "Elder's Muisak",
+        "code": "T8_OFF_DEMONSKULL_HELL"
+      },
+      {
+        "name": "Elder's Knight Helmet",
+        "code": "T8_HEAD_PLATE_SET2"
+      },
+      {
+        "name": "Elder's Martlock Cape",
+        "code": "T8_CAPEITEM_FW_MARTLOCK"
+      },
+      {
+        "name": "Elder's Hellion Jacket",
+        "code": "T8_ARMOR_LEATHER_HELL"
+      },
+      {
+        "name": "Elder's Stalker Shoes",
+        "code": "T8_SHOES_LEATHER_MORGANA"
+      }
+    ]
+  },
+  {
+    "bundle_code": "fists_of_avalon_zvz_pvp_build",
+    "bundle_name": "Fists of Avalon ZvZ PvP Build",
+    "items": [
+      {
+        "name": "Elder's Fists of Avalon",
+        "code": "T8_2H_KNUCKLES_AVALON"
+      },
+      {
+        "name": "Elder's Assassin Hood",
+        "code": "T8_HEAD_LEATHER_SET3"
+      },
+      {
+        "name": "Elder's Martlock Cape",
+        "code": "T8_CAPEITEM_FW_MARTLOCK"
+      },
+      {
+        "name": "Elder's Jacket of Tenacity",
+        "code": "T8_ARMOR_LEATHER_AVALON"
+      },
+      {
+        "name": "Elder's Royal Sandals",
+        "code": "T8_SHOES_CLOTH_ROYAL"
+      }
+    ]
+  },
+  {
+    "bundle_code": "halberd_zvz_pvp_build",
+    "bundle_name": "Halberd ZvZ PvP Build",
+    "items": [
+      {
+        "name": "Elder's Halberd",
+        "code": "T8_2H_HALBERD"
+      },
+      {
+        "name": "Elder's Knight Helmet",
+        "code": "T8_HEAD_PLATE_SET2"
+      },
+      {
+        "name": "Elder's Lymhurst Cape",
+        "code": "T8_CAPEITEM_FW_LYMHURST"
+      },
+      {
+        "name": "Elder's Jacket of Tenacity",
+        "code": "T8_ARMOR_LEATHER_AVALON"
+      },
+      {
+        "name": "Elder's Royal Sandals",
+        "code": "T8_SHOES_CLOTH_ROYAL"
+      }
+    ]
+  },
+  {
+    "bundle_code": "hellfire_hands_zvz_pvp_build",
+    "bundle_name": "Hellfire Hands ZvZ PvP Build",
+    "items": [
+      {
+        "name": "Elder's Hellfire Hands",
+        "code": "T8_2H_KNUCKLES_HELL"
+      },
+      {
+        "name": "Elder's Assassin Hood",
+        "code": "T8_HEAD_LEATHER_SET3"
+      },
+      {
+        "name": "Elder's Martlock Cape",
+        "code": "T8_CAPEITEM_FW_MARTLOCK"
+      },
+      {
+        "name": "Elder's Hellion Jacket",
+        "code": "T8_ARMOR_LEATHER_HELL"
+      },
+      {
+        "name": "Elder's Royal Sandals",
+        "code": "T8_SHOES_CLOTH_ROYAL"
+      }
+    ]
+  },
+  {
+    "bundle_code": "infernal_scythe_zvz_pvp_build",
+    "bundle_name": "Infernal Scythe ZvZ PvP Build",
+    "items": [
+      {
+        "name": "Elder's Infernal Scythe",
+        "code": "T8_2H_SCYTHE_HELL"
+      },
+      {
+        "name": "Elder's Knight Helmet",
+        "code": "T8_HEAD_PLATE_SET2"
+      },
+      {
+        "name": "Elder's Lymhurst Cape",
+        "code": "T8_CAPEITEM_FW_LYMHURST"
+      },
+      {
+        "name": "Elder's Hellion Jacket",
+        "code": "T8_ARMOR_LEATHER_HELL"
+      },
+      {
+        "name": "Elder's Royal Sandals",
+        "code": "T8_SHOES_CLOTH_ROYAL"
+      }
+    ]
+  },
+  {
+    "bundle_code": "realmbreaker_zvz_pvp_build",
+    "bundle_name": "Realmbreaker ZvZ PvP Build",
+    "items": [
+      {
+        "name": "Elder's Realmbreaker",
+        "code": "T8_2H_AXE_AVALON"
+      },
+      {
+        "name": "Elder's Knight Helmet",
+        "code": "T8_HEAD_PLATE_SET2"
+      },
+      {
+        "name": "Elder's Avalonian Cape",
+        "code": "T8_CAPEITEM_AVALON"
+      },
+      {
+        "name": "Elder's Hellion Jacket",
+        "code": "T8_ARMOR_LEATHER_HELL"
+      },
+      {
+        "name": "Elder's Royal Sandals",
+        "code": "T8_SHOES_CLOTH_ROYAL"
+      }
+    ]
+  },
+  {
+    "bundle_code": "rift_glaive_zvz_bombing_build",
+    "bundle_name": "Rift Glaive ZvZ Bombing Build",
+    "items": [
+      {
+        "name": "Elder's Rift Glaive",
+        "code": "T8_2H_GLAIVE_CRYSTAL"
+      },
+      {
+        "name": "Elder's Mistwalker Hood",
+        "code": "T8_HEAD_LEATHER_FEY"
+      },
+      {
+        "name": "Elder's Lymhurst Cape",
+        "code": "T8_CAPEITEM_FW_LYMHURST"
+      },
+      {
+        "name": "Elder's Jacket of Tenacity",
+        "code": "T8_ARMOR_LEATHER_AVALON"
+      },
+      {
+        "name": "Elder's Graveguard Boots",
+        "code": "T8_SHOES_PLATE_UNDEAD"
+      }
+    ]
+  },
+  {
+    "bundle_code": "spiked_gauntlets_zvz_pvp_build",
+    "bundle_name": "Spiked Gauntlets ZvZ PvP Build",
+    "items": [
+      {
+        "name": "Elder's Spiked Gauntlets",
+        "code": "T8_2H_KNUCKLES_SET3"
+      },
+      {
+        "name": "Elder's Assassin Hood",
+        "code": "T8_HEAD_LEATHER_SET3"
+      },
+      {
+        "name": "Elder's Lymhurst Cape",
+        "code": "T8_CAPEITEM_FW_LYMHURST"
+      },
+      {
+        "name": "Elder's Hellion Jacket",
+        "code": "T8_ARMOR_LEATHER_HELL"
+      },
+      {
+        "name": "Elder's Royal Sandals",
+        "code": "T8_SHOES_CLOTH_ROYAL"
+      }
+    ]
+  },
+  {
+    "bundle_code": "spirithunter_zvz_pvp_build",
+    "bundle_name": "Spirithunter ZvZ PvP Build",
+    "items": [
+      {
+        "name": "Elder's Spirithunter",
+        "code": "T8_2H_HARPOON_HELL"
+      },
+      {
+        "name": "Elder's Assassin Hood",
+        "code": "T8_HEAD_LEATHER_SET3"
+      },
+      {
+        "name": "Elder's Martlock Cape",
+        "code": "T8_CAPEITEM_FW_MARTLOCK"
+      },
+      {
+        "name": "Elder's Hellion Jacket",
+        "code": "T8_ARMOR_LEATHER_HELL"
+      },
+      {
+        "name": "Elder's Royal Sandals",
+        "code": "T8_SHOES_CLOTH_ROYAL"
+      }
+    ]
+  },
+  {
+    "bundle_code": "ursine_maulers_zvz_pvp_build",
+    "bundle_name": "Ursine Maulers ZvZ PvP Build",
+    "items": [
+      {
+        "name": "Elder's Ursine Maulers",
+        "code": "T8_2H_KNUCKLES_KEEPER"
+      },
+      {
+        "name": "Elder's Assassin Hood",
+        "code": "T8_HEAD_LEATHER_SET3"
+      },
+      {
+        "name": "Elder's Martlock Cape",
+        "code": "T8_CAPEITEM_FW_MARTLOCK"
+      },
+      {
+        "name": "Elder's Hellion Jacket",
+        "code": "T8_ARMOR_LEATHER_HELL"
+      },
+      {
+        "name": "Elder's Royal Sandals",
+        "code": "T8_SHOES_CLOTH_ROYAL"
+      }
+    ]
+  },
+  {
+    "bundle_code": "energy_shaper_zvz_pvp_build",
+    "bundle_name": "Energy Shaper ZvZ PvP Build",
+    "items": [
+      {
+        "name": "Elder's Energy Shaper",
+        "code": "T8_2H_CROSSBOW_CANNON_AVALON"
+      },
+      {
+        "name": "Elder's Cowl of Purity",
+        "code": "T8_HEAD_CLOTH_AVALON"
+      },
+      {
+        "name": "Elder's Lymhurst Cape",
+        "code": "T8_CAPEITEM_FW_LYMHURST"
+      },
+      {
+        "name": "Elder's Cleric Robe",
+        "code": "T8_ARMOR_CLOTH_SET2"
+      },
+      {
+        "name": "Elder's Royal Sandals",
+        "code": "T8_SHOES_CLOTH_ROYAL"
+      }
+    ]
+  },
+  {
+    "bundle_code": "longbow_zvz_pvp_build",
+    "bundle_name": "Longbow ZvZ PvP Build",
+    "items": [
+      {
+        "name": "Elder's Longbow",
+        "code": "T8_2H_LONGBOW"
+      },
+      {
+        "name": "Elder's Assassin Hood",
+        "code": "T8_HEAD_LEATHER_SET3"
+      },
+      {
+        "name": "Elder's Martlock Cape",
+        "code": "T8_CAPEITEM_FW_MARTLOCK"
+      },
+      {
+        "name": "Elder's Cleric Robe",
+        "code": "T8_ARMOR_CLOTH_SET2"
+      },
+      {
+        "name": "Elder's Royal Sandals",
+        "code": "T8_SHOES_CLOTH_ROYAL"
+      }
+    ]
+  },
+  {
+    "bundle_code": "mistpiercer_zvz_pvp_build",
+    "bundle_name": "Mistpiercer ZvZ PvP Build",
+    "items": [
+      {
+        "name": "Elder's Mistpiercer",
+        "code": "T8_2H_BOW_AVALON"
+      },
+      {
+        "name": "Elder's Cowl of Purity",
+        "code": "T8_HEAD_CLOTH_AVALON"
+      },
+      {
+        "name": "Elder's Lymhurst Cape",
+        "code": "T8_CAPEITEM_FW_LYMHURST"
+      },
+      {
+        "name": "Elder's Hunter Jacke",
+        "code": "UNKNOWN"
+      },
+      {
+        "name": "Elder's Royal Sandals",
+        "code": "T8_SHOES_CLOTH_ROYAL"
+      }
+    ]
+  },
+  {
+    "bundle_code": "occult_staff_zvz_support_build",
+    "bundle_name": "Occult Staff ZvZ Support Build",
+    "items": [
+      {
+        "name": "Elder's Occult Staff",
+        "code": "T8_2H_ARCANESTAFF_HELL"
+      },
+      {
+        "name": "Elder's Cryptcandle",
+        "code": "T8_OFF_LAMP_UNDEAD"
+      },
+      {
+        "name": "Elder's Cleric Cowl",
+        "code": "T8_HEAD_CLOTH_SET2"
+      },
+      {
+        "name": "Elder's Lymhurst Cape",
+        "code": "T8_CAPEITEM_FW_LYMHURST"
+      },
+      {
+        "name": "Elder's Royal Jacket",
+        "code": "T8_ARMOR_LEATHER_ROYAL"
+      },
+      {
+        "name": "Elder's Boots of Valor",
+        "code": "T8_SHOES_PLATE_AVALON"
+      }
+    ]
+  },
+  {
+    "bundle_code": "permafrost_prism_zvz_pvp_build",
+    "bundle_name": "Permafrost Prism ZvZ PvP Build",
+    "items": [
+      {
+        "name": "Elder's Permafrost Prism",
+        "code": "T8_2H_ICECRYSTAL_UNDEAD"
+      },
+      {
+        "name": "Elder's Assassin Hood",
+        "code": "T8_HEAD_LEATHER_SET3"
+      },
+      {
+        "name": "Elder's Lymhurst Cape",
+        "code": "T8_CAPEITEM_FW_LYMHURST"
+      },
+      {
+        "name": "Elder's Scholar Robe",
+        "code": "T8_ARMOR_CLOTH_SET1"
+      },
+      {
+        "name": "Elder's Boots of Valor",
+        "code": "T8_SHOES_PLATE_AVALON"
+      }
+    ]
+  },
+  {
+    "bundle_code": "siegebow_zvz_build",
+    "bundle_name": "Siegebow ZvZ Build",
+    "items": [
+      {
+        "name": "Elder's Siegebow",
+        "code": "T8_2H_CROSSBOWLARGE_MORGANA"
+      },
+      {
+        "name": "Elder's Mistwalker Hood",
+        "code": "T8_HEAD_LEATHER_FEY"
+      },
+      {
+        "name": "Elder's Lymhurst Cape",
+        "code": "T8_CAPEITEM_FW_LYMHURST"
+      },
+      {
+        "name": "Elder's Hunter Jacket",
+        "code": "T8_ARMOR_LEATHER_SET2"
+      },
+      {
+        "name": "Elder's Royal Sandals",
+        "code": "T8_SHOES_CLOTH_ROYAL"
+      }
+    ]
+  },
+  {
+    "bundle_code": "wailing_bow_zvz_pvp_build",
+    "bundle_name": "Wailing Bow ZvZ PvP Build",
+    "items": [
+      {
+        "name": "Elder's Wailing Bow",
+        "code": "T8_2H_BOW_HELL"
+      },
+      {
+        "name": "Elder's Cowl of Purity",
+        "code": "T8_HEAD_CLOTH_AVALON"
+      },
+      {
+        "name": "Elder's Lymhurst Cape",
+        "code": "T8_CAPEITEM_FW_LYMHURST"
+      },
+      {
+        "name": "Elder's Hunter Jacket",
+        "code": "T8_ARMOR_LEATHER_SET2"
+      },
+      {
+        "name": "Elder's Royal Sandals",
+        "code": "T8_SHOES_CLOTH_ROYAL"
+      }
+    ]
+  },
+  {
+    "bundle_code": "witchwork_staff_zvz_build",
+    "bundle_name": "Witchwork Staff ZvZ Build",
+    "items": [
+      {
+        "name": "Elder's Witchwork Staff",
+        "code": "T8_MAIN_ARCANESTAFF_UNDEAD"
+      },
+      {
+        "name": "Elder's Cryptcandle",
+        "code": "T8_OFF_LAMP_UNDEAD"
+      },
+      {
+        "name": "Elder's Cleric Cowl",
+        "code": "T8_HEAD_CLOTH_SET2"
+      },
+      {
+        "name": "Elder's Lymhurst Cape",
+        "code": "T8_CAPEITEM_FW_LYMHURST"
+      },
+      {
+        "name": "Elder's Royal Jacket",
+        "code": "T8_ARMOR_LEATHER_ROYAL"
+      },
+      {
+        "name": "Elder's Boots of Valor",
+        "code": "T8_SHOES_PLATE_AVALON"
+      }
+    ]
+  },
+  {
+    "bundle_code": "icicle_staff_zvz_pvp_build",
+    "bundle_name": "Icicle Staff ZvZ PvP Build",
+    "items": [
+      {
+        "name": "Elder's Icicle Staff",
+        "code": "T8_2H_ICEGAUNTLETS_HELL"
+      },
+      {
+        "name": "Elder's Assassin Hood",
+        "code": "T8_HEAD_LEATHER_SET3"
+      },
+      {
+        "name": "Elder's Martlock Cape",
+        "code": "T8_CAPEITEM_FW_MARTLOCK"
+      },
+      {
+        "name": "Elder's Duskweaver Armor",
+        "code": "T8_ARMOR_PLATE_FEY"
+      },
+      {
+        "name": "Elder's Cleric Sandals",
+        "code": "T8_SHOES_CLOTH_SET2"
+      }
+    ]
+  },
+  {
+    "bundle_code": "malevolent_locus_zvz_pvp_build",
+    "bundle_name": "Malevolent Locus ZvZ PvP Build",
+    "items": [
+      {
+        "name": "Elder's Malevolent Locus",
+        "code": "T8_2H_ENIGMATICORB_MORGANA"
+      },
+      {
+        "name": "Elder's Assassin Hood",
+        "code": "T8_HEAD_LEATHER_SET3"
+      },
+      {
+        "name": "Elder's Martlock Cape",
+        "code": "T8_CAPEITEM_FW_MARTLOCK"
+      },
+      {
+        "name": "Elder's Judicator Armor",
+        "code": "T8_ARMOR_PLATE_KEEPER"
+      },
+      {
+        "name": "Elder's Scholar Sandals",
+        "code": "T8_SHOES_CLOTH_SET1"
+      }
+    ]
+  },
+  {
+    "bundle_code": "grovekeeper_zvz_pvp_build",
+    "bundle_name": "Grovekeeper ZvZ PvP Build",
+    "items": [
+      {
+        "name": "Elder's Grovekeeper",
+        "code": "T8_2H_RAM_KEEPER"
+      },
+      {
+        "name": "Elder's Judicator Helmet",
+        "code": "T8_HEAD_PLATE_KEEPER"
+      },
+      {
+        "name": "Elder's Martlock Cape",
+        "code": "T8_CAPEITEM_FW_MARTLOCK"
+      },
+      {
+        "name": "Elder's Duskweaver Armor",
+        "code": "T8_ARMOR_PLATE_FEY"
+      },
+      {
+        "name": "Elder's Hunter Shoes",
+        "code": "T8_SHOES_LEATHER_SET2"
+      }
+    ]
+  },
+  {
+    "bundle_code": "oathkeepers_support_zvz_build",
+    "bundle_name": "Oathkeepers Support ZvZ Build",
+    "items": [
+      {
+        "name": "Elder's Oathkeepers",
+        "code": "T8_2H_DUALMACE_AVALON"
+      },
+      {
+        "name": "Elder's Cleric Cowl",
+        "code": "T8_HEAD_CLOTH_SET2"
+      },
+      {
+        "name": "Elder's Lymhurst Cape",
+        "code": "T8_CAPEITEM_FW_LYMHURST"
+      },
+      {
+        "name": "Elder's Royal Jacket",
+        "code": "T8_ARMOR_LEATHER_ROYAL"
+      },
+      {
+        "name": "Elder's Boots of Valor",
+        "code": "T8_SHOES_PLATE_AVALON"
+      }
+    ]
+  },
+  {
+    "bundle_code": "one_handed_mace_pvp_zvz_build",
+    "bundle_name": "One Handed Mace PvP ZvZ Build",
+    "items": [
+      {
+        "name": "Elder's Mace",
+        "code": "T8_MAIN_MACE"
+      },
+      {
+        "name": "Elder's Leering Cane",
+        "code": "T8_OFF_JESTERCANE_HELL"
+      },
+      {
+        "name": "Elder's Knight Helmet",
+        "code": "T8_HEAD_PLATE_SET2"
+      },
+      {
+        "name": "Elder's Martlock Cape",
+        "code": "T8_CAPEITEM_FW_MARTLOCK"
+      },
+      {
+        "name": "Elder's Judicator Armor",
+        "code": "T8_ARMOR_PLATE_KEEPER"
+      },
+      {
+        "name": "Elder's Cleric Sandals",
+        "code": "T8_SHOES_CLOTH_SET2"
+      }
+    ]
+  },
+  {
+    "bundle_code": "staff_of_balance_zvz_pvp_build",
+    "bundle_name": "Staff of Balance ZvZ PvP Build",
+    "items": [
+      {
+        "name": "Elder's Staff of Balance",
+        "code": "T8_2H_ROCKSTAFF_KEEPER"
+      },
+      {
+        "name": "Elder's Assassin Hood",
+        "code": "T8_HEAD_LEATHER_SET3"
+      },
+      {
+        "name": "Elder's Martlock Cape",
+        "code": "T8_CAPEITEM_FW_MARTLOCK"
+      },
+      {
+        "name": "Elder's Duskweaver Armor",
+        "code": "T8_ARMOR_PLATE_FEY"
+      },
+      {
+        "name": "Elder's Cleric Sandals",
+        "code": "T8_SHOES_CLOTH_SET2"
+      }
+    ]
+  }
+]

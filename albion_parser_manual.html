@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <title>Albion Parser – Посібник користувача</title>
+  <style>
+    body {
+      background-color: #1c1c1c;
+      color: #e0e0e0;
+      font-family: "Roboto", sans-serif;
+      margin: 1.5cm;
+    }
+    header, footer {
+      position: fixed;
+      left: 0;
+      right: 0;
+      color: #00c0c4;
+      font-size: 0.9em;
+    }
+    header {
+      top: 0;
+      height: 2cm;
+      border-bottom: 1px solid #333;
+      padding: 5px 10px;
+    }
+    footer {
+      bottom: 0;
+      height: 1.5cm;
+      border-top: 1px solid #333;
+      padding: 5px 10px;
+      text-align: center;
+    }
+    .logo {
+      float: right;
+      height: 1.5cm;
+    }
+    main {
+      margin-top: 2.5cm;
+      margin-bottom: 2cm;
+    }
+    h1, h2, h3 {
+      color: #00c0c4;
+      font-family: "Exo 2.0", sans-serif;
+    }
+    h1 { font-size: 2em; margin-top: 1em; }
+    h2 { font-size: 1.5em; margin-top: 0.8em; }
+    h3 { font-size: 1.2em; margin-top: 0.6em; }
+    p, li {
+      font-size: 1em;
+      line-height: 1.6em;
+    }
+    ul { margin-left: 1.2em; }
+    .section { page-break-inside: avoid; margin-bottom: 1.5em; }
+    code { background-color: #2b2b2b; color: #00ffcc; padding: 2px 6px; border-radius: 4px; }
+    pre {
+      background-color: #2b2b2b;
+      color: #00ffcc;
+      padding: 10px;
+      border-radius: 6px;
+      overflow-x: auto;
+    }
+    table { width:100%; border-collapse: collapse; margin-top:10px; }
+    th, td {
+      border:1px solid #333;
+      padding:6px;
+      text-align:left;
+    }
+    th { background:#00c0c420; color:#00c0c4; }
+  </style>
+</head>
+<body>
+  <header>
+    <span>Albion Parser – Посібник користувача (Жовтень 2025)</span>
+    <img class="logo" src="https://rpgcash.net/assets/logo.png" alt="RPGcash Logo">
+  </header>
+
+  <footer>
+    https://rpgcash.net — RPGcash Team, 2025
+  </footer>
+
+  <main>
+
+  <div class="section">
+    <h1>1. Вступ</h1>
+    <p><b>Albion Parser</b> — це система автоматизації для збору, обробки та візуалізації даних цін Albion Online. Вона створена для генерації готових HTML-сторінок наборів (Bundles) із динамічними цінами, іконками предметів та маркап-розрахунками для сайту RPGcash.</p>
+    <p>Посібник пояснює встановлення, запуск, оновлення та технічне обслуговування Albion Parser v2 (станом на жовтень 2025 року).</p>
+  </div>
+
+  <div class="section">
+    <h1>2. Структура проєкту</h1>
+    <h2>2.1 Основні папки та файли</h2>
+    <table>
+      <tr><th>Елемент</th><th>Опис</th></tr>
+      <tr><td>albion_parser_v2.py</td><td>Головний модуль збору цін і базових перевірок.</td></tr>
+      <tr><td>generate_html_bundles.py</td><td>Генератор HTML-сторінок із наборів (Bundles).</td></tr>
+      <tr><td>bundles_full_with_codes.json</td><td>Повна база наборів із кодами предметів.</td></tr>
+      <tr><td>items_prices_filtered.csv</td><td>Актуальні ціни після фільтрації.</td></tr>
+      <tr><td>icons\</td><td>Папка з PNG-іконками предметів (T8, @1–@3).</td></tr>
+      <tr><td>out_html\</td><td>Готові згенеровані сторінки.</td></tr>
+      <tr><td>cleanup_old_files.py</td><td>Автоматичне очищення від старих версій і логів.</td></tr>
+      <tr><td>cleanup_log.txt</td><td>Звіт про останнє очищення.</td></tr>
+    </table>
+    <h2>2.2 Що треба зберегти</h2>
+    <ul>
+      <li><b>bundles_full_with_codes.json</b> — головна база наборів.</li>
+      <li><b>items_prices_filtered.csv</b> — джерело актуальних цін.</li>
+      <li><b>icons\</b> — усі іконки, не видаляти при очищенні.</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h1>3. Підготовка перед запуском</h1>
+    <h2>3.1 Перевірка Python</h2>
+    <pre>python --version</pre>
+    <p>Рекомендована версія: Python 3.10 або новіша.</p>
+
+    <h2>3.2 Встановлення залежностей</h2>
+    <pre>pip install pandas</pre>
+
+    <h2>3.3 Підготовка файлів</h2>
+    <p>Переконайся, що в корені <code>C:\Albion_parser</code> є JSON, CSV та папка icons.</p>
+  </div>
+
+  <div class="section">
+    <h1>4. Генерація HTML-сторінок</h1>
+    <h2>4.1 Команда запуску</h2>
+    <pre>cd C:\Albion_parser
+python generate_html_bundles.py --bundles bundles_full_with_codes.json --prices items_prices_filtered.csv --out out_html --markup 25</pre>
+    <h2>4.2 Параметри</h2>
+    <ul>
+      <li><b>--bundles</b> – джерело наборів.</li>
+      <li><b>--prices</b> – таблиця цін.</li>
+      <li><b>--out</b> – вихідна папка.</li>
+      <li><b>--markup</b> – націнка в % (напр. 25 = +25%).</li>
+    </ul>
+    <p>Результат: у папці <code>out_html\</code> з’являться готові сторінки з актуальними цінами.</p>
+  </div>
+
+  <div class="section">
+    <h1>5. Перевірка покриття (coverage)</h1>
+    <p>Для оцінки повноти даних запусти:</p>
+    <pre>python audit_bundle_html_coverage.py</pre>
+    <p>Скрипт звіряє вміст JSON і CSV та показує % покриття цін.</p>
+  </div>
+
+  <div class="section">
+    <h1>6. Очищення проєкту</h1>
+    <pre>python cleanup_old_files.py</pre>
+    <p>Видаляє старі версії файлів, тести та логи, залишаючи актуальні дані.  
+    Звіт зберігається у <code>cleanup_log.txt</code>.</p>
+  </div>
+
+  <div class="section">
+    <h1>7. Типові помилки та рішення</h1>
+    <table>
+      <tr><th>Проблема</th><th>Причина</th><th>Рішення</th></tr>
+      <tr><td>FileNotFoundError</td><td>Неправильний шлях до файлу</td><td>Перевірити імена у параметрах команди.</td></tr>
+      <tr><td>NameError 'bundles'</td><td>JSON відкрито як список</td><td>Перевірити структуру <code>bundles_full_with_codes.json</code>.</td></tr>
+      <tr><td>Немає цін або картинок</td><td>Відсутній код у CSV чи іконка</td><td>Перевірити <code>items_prices_filtered.csv</code> та <code>icons\</code>.</td></tr>
+      <tr><td>HTTP 404</td><td>Іконка не знайдена</td><td>Додати PNG вручну або створити заглушку.</td></tr>
+    </table>
+  </div>
+
+  <div class="section">
+    <h1>8. Приклад повного циклу</h1>
+    <pre>cd C:\Albion_parser
+python albion_parser_v2.py
+python generate_html_bundles.py --bundles bundles_full_with_codes.json --prices items_prices_filtered.csv --out out_html --markup 25
+python audit_bundle_html_coverage.py
+python cleanup_old_files.py</pre>
+    <p>Результат: оновлені HTML-сторінки з актуальними цінами, готові до публікації.</p>
+  </div>
+
+  <div class="section">
+    <h1>9. Поради та підтримка</h1>
+    <ul>
+      <li>Регулярно оновлюй <code>items_prices_filtered.csv</code>.</li>
+      <li>Зберігай резервну копію <code>bundles_full_with_codes.json</code>.</li>
+      <li>Раз на тиждень запускай <code>cleanup_old_files.py</code>.</li>
+      <li>Перед новим релізом перевір усі іконки в <code>icons\</code>.</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h1>Додаток A — Команди CMD</h1>
+    <pre>
+:: Перевірка Python
+python --version
+
+:: Встановлення залежностей
+pip install pandas
+
+:: Генерація HTML-сторінок
+python generate_html_bundles.py --bundles bundles_full_with_codes.json --prices items_prices_filtered.csv --out out_html --markup 25
+
+:: Перевірка покриття
+python audit_bundle_html_coverage.py
+
+:: Очищення системи
+python cleanup_old_files.py
+
+:: Повний цикл
+cd C:\Albion_parser
+python albion_parser_v2.py
+python generate_html_bundles.py --bundles bundles_full_with_codes.json --prices items_prices_filtered.csv --out out_html --markup 25
+python audit_bundle_html_coverage.py
+python cleanup_old_files.py
+    </pre>
+  </div>
+
+  </main>
+</body>
+</html>

@@ -1,0 +1,670 @@
+==================================================
+[START] Albion Parser Auto Update  13.10.2025 14:55:21,89
+[1/3] Оновлення цін...
+^C==================================================
+[START] Albion Parser Auto Update  13.10.2025 14:57:56,27
+[1/3] Оновлення цін...
+[info] Starting enhanced batch fetch with enchants @1-@3...
+[ok] Loaded 175 item codes
+
+[batch] code..T8_2H_CLAWPAIR
+[ok] batch code..T8_2H_CLAWPAIR (Bridgewatch)
+[ok] batch code..T8_2H_CLAWPAIR (Martlock)
+[ok] batch code..T8_2H_CLAWPAIR (Fort Sterling)
+[ok] batch code..T8_2H_CLAWPAIR (Lymhurst)
+[ok] batch code..T8_2H_CLAWPAIR (Thetford)
+
+[batch] T8_2H_CLAYMORE..T8_2H_DUALAXE_KEEPER
+[ok] batch T8_2H_CLAYMORE..T8_2H_DUALAXE_KEEPER (Bridgewatch)
+[ok] batch T8_2H_CLAYMORE..T8_2H_DUALAXE_KEEPER (Martlock)
+[ok] batch T8_2H_CLAYMORE..T8_2H_DUALAXE_KEEPER (Fort Sterling)
+[ok] batch T8_2H_CLAYMORE..T8_2H_DUALAXE_KEEPER (Lymhurst)
+[ok] batch T8_2H_CLAYMORE..T8_2H_DUALAXE_KEEPER (Thetford)
+
+[batch] T8_2H_DUALCROSSBOW_CRYSTAL..T8_2H_GLAIVE_CRYSTAL
+[ok] batch T8_2H_DUALCROSSBOW_CRYSTAL..T8_2H_GLAIVE_CRYSTAL (Bridgewatch)
+[ok] batch T8_2H_DUALCROSSBOW_CRYSTAL..T8_2H_GLAIVE_CRYSTAL (Martlock)
+[ok] batch T8_2H_DUALCROSSBOW_CRYSTAL..T8_2H_GLAIVE_CRYSTAL (Fort Sterling)
+[ok] batch T8_2H_DUALCROSSBOW_CRYSTAL..T8_2H_GLAIVE_CRYSTAL (Lymhurst)
+[ok] batch T8_2H_DUALCROSSBOW_CRYSTAL..T8_2H_GLAIVE_CRYSTAL (Thetford)
+
+[batch] T8_2H_HALBERD..T8_2H_INFERNOSTAFF_MORGANA
+[ok] batch T8_2H_HALBERD..T8_2H_INFERNOSTAFF_MORGANA (Bridgewatch)
+[ok] batch T8_2H_HALBERD..T8_2H_INFERNOSTAFF_MORGANA (Martlock)
+[ok] batch T8_2H_HALBERD..T8_2H_INFERNOSTAFF_MORGANA (Fort Sterling)
+[ok] batch T8_2H_HALBERD..T8_2H_INFERNOSTAFF_MORGANA (Lymhurst)
+[ok] batch T8_2H_HALBERD..T8_2H_INFERNOSTAFF_MORGANA (Thetford)
+
+[batch] T8_2H_KNUCKLES_AVALON..T8_2H_QUARTERSTAFF_AVALON
+[ok] batch T8_2H_KNUCKLES_AVALON..T8_2H_QUARTERSTAFF_AVALON (Bridgewatch)
+[ok] batch T8_2H_KNUCKLES_AVALON..T8_2H_QUARTERSTAFF_AVALON (Martlock)
+[ok] batch T8_2H_KNUCKLES_AVALON..T8_2H_QUARTERSTAFF_AVALON (Fort Sterling)
+[ok] batch T8_2H_KNUCKLES_AVALON..T8_2H_QUARTERSTAFF_AVALON (Lymhurst)
+[ok] batch T8_2H_KNUCKLES_AVALON..T8_2H_QUARTERSTAFF_AVALON (Thetford)
+
+[batch] T8_2H_RAM_KEEPER..T8_ARMOR_CLOTH_FEY
+[ok] batch T8_2H_RAM_KEEPER..T8_ARMOR_CLOTH_FEY (Bridgewatch)
+[ok] batch T8_2H_RAM_KEEPER..T8_ARMOR_CLOTH_FEY (Martlock)
+[ok] batch T8_2H_RAM_KEEPER..T8_ARMOR_CLOTH_FEY (Fort Sterling)
+[ok] batch T8_2H_RAM_KEEPER..T8_ARMOR_CLOTH_FEY (Lymhurst)
+[ok] batch T8_2H_RAM_KEEPER..T8_ARMOR_CLOTH_FEY (Thetford)
+
+[batch] T8_ARMOR_CLOTH_KEEPER..T8_ARMOR_GATHERER_ORE
+[ok] batch T8_ARMOR_CLOTH_KEEPER..T8_ARMOR_GATHERER_ORE (Bridgewatch)
+[ok] batch T8_ARMOR_CLOTH_KEEPER..T8_ARMOR_GATHERER_ORE (Martlock)
+[ok] batch T8_ARMOR_CLOTH_KEEPER..T8_ARMOR_GATHERER_ORE (Fort Sterling)
+[ok] batch T8_ARMOR_CLOTH_KEEPER..T8_ARMOR_GATHERER_ORE (Lymhurst)
+[ok] batch T8_ARMOR_CLOTH_KEEPER..T8_ARMOR_GATHERER_ORE (Thetford)
+
+[batch] T8_ARMOR_GATHERER_ROCK..T8_ARMOR_LEATHER_SET3
+[ok] batch T8_ARMOR_GATHERER_ROCK..T8_ARMOR_LEATHER_SET3 (Bridgewatch)
+[ok] batch T8_ARMOR_GATHERER_ROCK..T8_ARMOR_LEATHER_SET3 (Martlock)
+[ok] batch T8_ARMOR_GATHERER_ROCK..T8_ARMOR_LEATHER_SET3 (Fort Sterling)
+[ok] batch T8_ARMOR_GATHERER_ROCK..T8_ARMOR_LEATHER_SET3 (Lymhurst)
+[ok] batch T8_ARMOR_GATHERER_ROCK..T8_ARMOR_LEATHER_SET3 (Thetford)
+
+[batch] T8_ARMOR_LEATHER_UNDEAD..T8_CAPEITEM_FW_FORTSTERLING
+[ok] batch T8_ARMOR_LEATHER_UNDEAD..T8_CAPEITEM_FW_FORTSTERLING (Bridgewatch)
+[ok] batch T8_ARMOR_LEATHER_UNDEAD..T8_CAPEITEM_FW_FORTSTERLING (Martlock)
+[ok] batch T8_ARMOR_LEATHER_UNDEAD..T8_CAPEITEM_FW_FORTSTERLING (Fort Sterling)
+[ok] batch T8_ARMOR_LEATHER_UNDEAD..T8_CAPEITEM_FW_FORTSTERLING (Lymhurst)
+[ok] batch T8_ARMOR_LEATHER_UNDEAD..T8_CAPEITEM_FW_FORTSTERLING (Thetford)
+
+[batch] T8_CAPEITEM_FW_LYMHURST..T8_HEAD_CLOTH_ROYAL
+[ok] batch T8_CAPEITEM_FW_LYMHURST..T8_HEAD_CLOTH_ROYAL (Bridgewatch)
+[ok] batch T8_CAPEITEM_FW_LYMHURST..T8_HEAD_CLOTH_ROYAL (Martlock)
+[ok] batch T8_CAPEITEM_FW_LYMHURST..T8_HEAD_CLOTH_ROYAL (Fort Sterling)
+[ok] batch T8_CAPEITEM_FW_LYMHURST..T8_HEAD_CLOTH_ROYAL (Lymhurst)
+[ok] batch T8_CAPEITEM_FW_LYMHURST..T8_HEAD_CLOTH_ROYAL (Thetford)
+
+[batch] T8_HEAD_CLOTH_SET1..T8_HEAD_LEATHER_FEY
+[ok] batch T8_HEAD_CLOTH_SET1..T8_HEAD_LEATHER_FEY (Bridgewatch)
+[ok] batch T8_HEAD_CLOTH_SET1..T8_HEAD_LEATHER_FEY (Martlock)
+[ok] batch T8_HEAD_CLOTH_SET1..T8_HEAD_LEATHER_FEY (Fort Sterling)
+[ok] batch T8_HEAD_CLOTH_SET1..T8_HEAD_LEATHER_FEY (Lymhurst)
+[ok] batch T8_HEAD_CLOTH_SET1..T8_HEAD_LEATHER_FEY (Thetford)
+
+[batch] T8_HEAD_LEATHER_MORGANA..T8_HEAD_PLATE_SET2
+[ok] batch T8_HEAD_LEATHER_MORGANA..T8_HEAD_PLATE_SET2 (Bridgewatch)
+[ok] batch T8_HEAD_LEATHER_MORGANA..T8_HEAD_PLATE_SET2 (Martlock)
+[ok] batch T8_HEAD_LEATHER_MORGANA..T8_HEAD_PLATE_SET2 (Fort Sterling)
+[ok] batch T8_HEAD_LEATHER_MORGANA..T8_HEAD_PLATE_SET2 (Lymhurst)
+[ok] batch T8_HEAD_LEATHER_MORGANA..T8_HEAD_PLATE_SET2 (Thetford)
+
+[batch] T8_HEAD_PLATE_SET3..T8_MAIN_DAGGER
+[ok] batch T8_HEAD_PLATE_SET3..T8_MAIN_DAGGER (Bridgewatch)
+[ok] batch T8_HEAD_PLATE_SET3..T8_MAIN_DAGGER (Martlock)
+[ok] batch T8_HEAD_PLATE_SET3..T8_MAIN_DAGGER (Fort Sterling)
+[ok] batch T8_HEAD_PLATE_SET3..T8_MAIN_DAGGER (Lymhurst)
+[ok] batch T8_HEAD_PLATE_SET3..T8_MAIN_DAGGER (Thetford)
+
+[batch] T8_MAIN_FIRESTAFF..T8_MAIN_SPEAR
+[ok] batch T8_MAIN_FIRESTAFF..T8_MAIN_SPEAR (Bridgewatch)
+[ok] batch T8_MAIN_FIRESTAFF..T8_MAIN_SPEAR (Martlock)
+[ok] batch T8_MAIN_FIRESTAFF..T8_MAIN_SPEAR (Fort Sterling)
+[ok] batch T8_MAIN_FIRESTAFF..T8_MAIN_SPEAR (Lymhurst)
+[ok] batch T8_MAIN_FIRESTAFF..T8_MAIN_SPEAR (Thetford)
+
+[batch] T8_MAIN_SPEAR_KEEPER..T8_OFF_TORCH
+[ok] batch T8_MAIN_SPEAR_KEEPER..T8_OFF_TORCH (Bridgewatch)
+[ok] batch T8_MAIN_SPEAR_KEEPER..T8_OFF_TORCH (Martlock)
+[ok] batch T8_MAIN_SPEAR_KEEPER..T8_OFF_TORCH (Fort Sterling)
+[ok] batch T8_MAIN_SPEAR_KEEPER..T8_OFF_TORCH (Lymhurst)
+[ok] batch T8_MAIN_SPEAR_KEEPER..T8_OFF_TORCH (Thetford)
+
+[batch] T8_OFF_TOTEM_KEEPER..T8_SHOES_GATHERER_HIDE
+[ok] batch T8_OFF_TOTEM_KEEPER..T8_SHOES_GATHERER_HIDE (Bridgewatch)
+[ok] batch T8_OFF_TOTEM_KEEPER..T8_SHOES_GATHERER_HIDE (Martlock)
+[ok] batch T8_OFF_TOTEM_KEEPER..T8_SHOES_GATHERER_HIDE (Fort Sterling)
+[ok] batch T8_OFF_TOTEM_KEEPER..T8_SHOES_GATHERER_HIDE (Lymhurst)
+[ok] batch T8_OFF_TOTEM_KEEPER..T8_SHOES_GATHERER_HIDE (Thetford)
+
+[batch] T8_SHOES_GATHERER_ORE..T8_SHOES_PLATE_GATHERER_STONE
+[ok] batch T8_SHOES_GATHERER_ORE..T8_SHOES_PLATE_GATHERER_STONE (Bridgewatch)
+[ok] batch T8_SHOES_GATHERER_ORE..T8_SHOES_PLATE_GATHERER_STONE (Martlock)
+[ok] batch T8_SHOES_GATHERER_ORE..T8_SHOES_PLATE_GATHERER_STONE (Fort Sterling)
+[ok] batch T8_SHOES_GATHERER_ORE..T8_SHOES_PLATE_GATHERER_STONE (Lymhurst)
+[ok] batch T8_SHOES_GATHERER_ORE..T8_SHOES_PLATE_GATHERER_STONE (Thetford)
+
+[batch] T8_SHOES_PLATE_SET1..T8_ARMOR_LEATHER_SET1
+[ok] batch T8_SHOES_PLATE_SET1..T8_ARMOR_LEATHER_SET1 (Bridgewatch)
+[ok] batch T8_SHOES_PLATE_SET1..T8_ARMOR_LEATHER_SET1 (Martlock)
+[ok] batch T8_SHOES_PLATE_SET1..T8_ARMOR_LEATHER_SET1 (Fort Sterling)
+[ok] batch T8_SHOES_PLATE_SET1..T8_ARMOR_LEATHER_SET1 (Lymhurst)
+[ok] batch T8_SHOES_PLATE_SET1..T8_ARMOR_LEATHER_SET1 (Thetford)
+Traceback (most recent call last):
+  File "C:\Albion_parser\scripts\fetch_priceindex.py", line 78, in <module>
+    print(f"\n[done] Saved {len(all_rows)} rows \u2192 {OUTPUT_FILE}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hedji\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 26: character maps to <undefined>
+[ERR] fetch_priceindex.py завершився з помилкою.
+==================================================
+[START] Albion Parser Auto Update  13.10.2025 15:50:48,16
+[1/3] Оновлення цін...
+^C==================================================
+[START] Albion Parser Auto Update  13.10.2025 16:46:49,57
+[1/3] Оновлення цін...
+[info] Starting enhanced batch fetch with enchants @1-@3...
+[ok] Loaded 175 item codes
+
+[batch] code..T8_2H_CLAWPAIR
+[ok] batch code..T8_2H_CLAWPAIR (Bridgewatch)
+[ok] batch code..T8_2H_CLAWPAIR (Martlock)
+[ok] batch code..T8_2H_CLAWPAIR (Fort Sterling)
+[ok] batch code..T8_2H_CLAWPAIR (Lymhurst)
+[ok] batch code..T8_2H_CLAWPAIR (Thetford)
+
+[batch] T8_2H_CLAYMORE..T8_2H_DUALAXE_KEEPER
+[ok] batch T8_2H_CLAYMORE..T8_2H_DUALAXE_KEEPER (Bridgewatch)
+[ok] batch T8_2H_CLAYMORE..T8_2H_DUALAXE_KEEPER (Martlock)
+[ok] batch T8_2H_CLAYMORE..T8_2H_DUALAXE_KEEPER (Fort Sterling)
+[ok] batch T8_2H_CLAYMORE..T8_2H_DUALAXE_KEEPER (Lymhurst)
+[ok] batch T8_2H_CLAYMORE..T8_2H_DUALAXE_KEEPER (Thetford)
+
+[batch] T8_2H_DUALCROSSBOW_CRYSTAL..T8_2H_GLAIVE_CRYSTAL
+[ok] batch T8_2H_DUALCROSSBOW_CRYSTAL..T8_2H_GLAIVE_CRYSTAL (Bridgewatch)
+[ok] batch T8_2H_DUALCROSSBOW_CRYSTAL..T8_2H_GLAIVE_CRYSTAL (Martlock)
+[ok] batch T8_2H_DUALCROSSBOW_CRYSTAL..T8_2H_GLAIVE_CRYSTAL (Fort Sterling)
+[ok] batch T8_2H_DUALCROSSBOW_CRYSTAL..T8_2H_GLAIVE_CRYSTAL (Lymhurst)
+[ok] batch T8_2H_DUALCROSSBOW_CRYSTAL..T8_2H_GLAIVE_CRYSTAL (Thetford)
+
+[batch] T8_2H_HALBERD..T8_2H_INFERNOSTAFF_MORGANA
+[ok] batch T8_2H_HALBERD..T8_2H_INFERNOSTAFF_MORGANA (Bridgewatch)
+[ok] batch T8_2H_HALBERD..T8_2H_INFERNOSTAFF_MORGANA (Martlock)
+[ok] batch T8_2H_HALBERD..T8_2H_INFERNOSTAFF_MORGANA (Fort Sterling)
+[ok] batch T8_2H_HALBERD..T8_2H_INFERNOSTAFF_MORGANA (Lymhurst)
+[ok] batch T8_2H_HALBERD..T8_2H_INFERNOSTAFF_MORGANA (Thetford)
+
+[batch] T8_2H_KNUCKLES_AVALON..T8_2H_QUARTERSTAFF_AVALON
+[ok] batch T8_2H_KNUCKLES_AVALON..T8_2H_QUARTERSTAFF_AVALON (Bridgewatch)
+[ok] batch T8_2H_KNUCKLES_AVALON..T8_2H_QUARTERSTAFF_AVALON (Martlock)
+[ok] batch T8_2H_KNUCKLES_AVALON..T8_2H_QUARTERSTAFF_AVALON (Fort Sterling)
+[ok] batch T8_2H_KNUCKLES_AVALON..T8_2H_QUARTERSTAFF_AVALON (Lymhurst)
+[ok] batch T8_2H_KNUCKLES_AVALON..T8_2H_QUARTERSTAFF_AVALON (Thetford)
+
+[batch] T8_2H_RAM_KEEPER..T8_ARMOR_CLOTH_FEY
+[ok] batch T8_2H_RAM_KEEPER..T8_ARMOR_CLOTH_FEY (Bridgewatch)
+[ok] batch T8_2H_RAM_KEEPER..T8_ARMOR_CLOTH_FEY (Martlock)
+[ok] batch T8_2H_RAM_KEEPER..T8_ARMOR_CLOTH_FEY (Fort Sterling)
+[ok] batch T8_2H_RAM_KEEPER..T8_ARMOR_CLOTH_FEY (Lymhurst)
+[ok] batch T8_2H_RAM_KEEPER..T8_ARMOR_CLOTH_FEY (Thetford)
+
+[batch] T8_ARMOR_CLOTH_KEEPER..T8_ARMOR_GATHERER_ORE
+[ok] batch T8_ARMOR_CLOTH_KEEPER..T8_ARMOR_GATHERER_ORE (Bridgewatch)
+[ok] batch T8_ARMOR_CLOTH_KEEPER..T8_ARMOR_GATHERER_ORE (Martlock)
+[ok] batch T8_ARMOR_CLOTH_KEEPER..T8_ARMOR_GATHERER_ORE (Fort Sterling)
+[ok] batch T8_ARMOR_CLOTH_KEEPER..T8_ARMOR_GATHERER_ORE (Lymhurst)
+[ok] batch T8_ARMOR_CLOTH_KEEPER..T8_ARMOR_GATHERER_ORE (Thetford)
+
+[batch] T8_ARMOR_GATHERER_ROCK..T8_ARMOR_LEATHER_SET3
+[ok] batch T8_ARMOR_GATHERER_ROCK..T8_ARMOR_LEATHER_SET3 (Bridgewatch)
+[ok] batch T8_ARMOR_GATHERER_ROCK..T8_ARMOR_LEATHER_SET3 (Martlock)
+[ok] batch T8_ARMOR_GATHERER_ROCK..T8_ARMOR_LEATHER_SET3 (Fort Sterling)
+[ok] batch T8_ARMOR_GATHERER_ROCK..T8_ARMOR_LEATHER_SET3 (Lymhurst)
+[ok] batch T8_ARMOR_GATHERER_ROCK..T8_ARMOR_LEATHER_SET3 (Thetford)
+
+[batch] T8_ARMOR_LEATHER_UNDEAD..T8_CAPEITEM_FW_FORTSTERLING
+[ok] batch T8_ARMOR_LEATHER_UNDEAD..T8_CAPEITEM_FW_FORTSTERLING (Bridgewatch)
+[ok] batch T8_ARMOR_LEATHER_UNDEAD..T8_CAPEITEM_FW_FORTSTERLING (Martlock)
+[ok] batch T8_ARMOR_LEATHER_UNDEAD..T8_CAPEITEM_FW_FORTSTERLING (Fort Sterling)
+[ok] batch T8_ARMOR_LEATHER_UNDEAD..T8_CAPEITEM_FW_FORTSTERLING (Lymhurst)
+[ok] batch T8_ARMOR_LEATHER_UNDEAD..T8_CAPEITEM_FW_FORTSTERLING (Thetford)
+
+[batch] T8_CAPEITEM_FW_LYMHURST..T8_HEAD_CLOTH_ROYAL
+[ok] batch T8_CAPEITEM_FW_LYMHURST..T8_HEAD_CLOTH_ROYAL (Bridgewatch)
+[ok] batch T8_CAPEITEM_FW_LYMHURST..T8_HEAD_CLOTH_ROYAL (Martlock)
+[ok] batch T8_CAPEITEM_FW_LYMHURST..T8_HEAD_CLOTH_ROYAL (Fort Sterling)
+[ok] batch T8_CAPEITEM_FW_LYMHURST..T8_HEAD_CLOTH_ROYAL (Lymhurst)
+[ok] batch T8_CAPEITEM_FW_LYMHURST..T8_HEAD_CLOTH_ROYAL (Thetford)
+
+[batch] T8_HEAD_CLOTH_SET1..T8_HEAD_LEATHER_FEY
+[ok] batch T8_HEAD_CLOTH_SET1..T8_HEAD_LEATHER_FEY (Bridgewatch)
+[ok] batch T8_HEAD_CLOTH_SET1..T8_HEAD_LEATHER_FEY (Martlock)
+[ok] batch T8_HEAD_CLOTH_SET1..T8_HEAD_LEATHER_FEY (Fort Sterling)
+[ok] batch T8_HEAD_CLOTH_SET1..T8_HEAD_LEATHER_FEY (Lymhurst)
+[ok] batch T8_HEAD_CLOTH_SET1..T8_HEAD_LEATHER_FEY (Thetford)
+
+[batch] T8_HEAD_LEATHER_MORGANA..T8_HEAD_PLATE_SET2
+[ok] batch T8_HEAD_LEATHER_MORGANA..T8_HEAD_PLATE_SET2 (Bridgewatch)
+[ok] batch T8_HEAD_LEATHER_MORGANA..T8_HEAD_PLATE_SET2 (Martlock)
+[ok] batch T8_HEAD_LEATHER_MORGANA..T8_HEAD_PLATE_SET2 (Fort Sterling)
+[ok] batch T8_HEAD_LEATHER_MORGANA..T8_HEAD_PLATE_SET2 (Lymhurst)
+[ok] batch T8_HEAD_LEATHER_MORGANA..T8_HEAD_PLATE_SET2 (Thetford)
+
+[batch] T8_HEAD_PLATE_SET3..T8_MAIN_DAGGER
+[ok] batch T8_HEAD_PLATE_SET3..T8_MAIN_DAGGER (Bridgewatch)
+[ok] batch T8_HEAD_PLATE_SET3..T8_MAIN_DAGGER (Martlock)
+[ok] batch T8_HEAD_PLATE_SET3..T8_MAIN_DAGGER (Fort Sterling)
+[ok] batch T8_HEAD_PLATE_SET3..T8_MAIN_DAGGER (Lymhurst)
+[ok] batch T8_HEAD_PLATE_SET3..T8_MAIN_DAGGER (Thetford)
+
+[batch] T8_MAIN_FIRESTAFF..T8_MAIN_SPEAR
+[ok] batch T8_MAIN_FIRESTAFF..T8_MAIN_SPEAR (Bridgewatch)
+[ok] batch T8_MAIN_FIRESTAFF..T8_MAIN_SPEAR (Martlock)
+[ok] batch T8_MAIN_FIRESTAFF..T8_MAIN_SPEAR (Fort Sterling)
+[ok] batch T8_MAIN_FIRESTAFF..T8_MAIN_SPEAR (Lymhurst)
+[ok] batch T8_MAIN_FIRESTAFF..T8_MAIN_SPEAR (Thetford)
+
+[batch] T8_MAIN_SPEAR_KEEPER..T8_OFF_TORCH
+[ok] batch T8_MAIN_SPEAR_KEEPER..T8_OFF_TORCH (Bridgewatch)
+[ok] batch T8_MAIN_SPEAR_KEEPER..T8_OFF_TORCH (Martlock)
+[ok] batch T8_MAIN_SPEAR_KEEPER..T8_OFF_TORCH (Fort Sterling)
+[ok] batch T8_MAIN_SPEAR_KEEPER..T8_OFF_TORCH (Lymhurst)
+[ok] batch T8_MAIN_SPEAR_KEEPER..T8_OFF_TORCH (Thetford)
+
+[batch] T8_OFF_TOTEM_KEEPER..T8_SHOES_GATHERER_HIDE
+[ok] batch T8_OFF_TOTEM_KEEPER..T8_SHOES_GATHERER_HIDE (Bridgewatch)
+[ok] batch T8_OFF_TOTEM_KEEPER..T8_SHOES_GATHERER_HIDE (Martlock)
+[ok] batch T8_OFF_TOTEM_KEEPER..T8_SHOES_GATHERER_HIDE (Fort Sterling)
+[ok] batch T8_OFF_TOTEM_KEEPER..T8_SHOES_GATHERER_HIDE (Lymhurst)
+[ok] batch T8_OFF_TOTEM_KEEPER..T8_SHOES_GATHERER_HIDE (Thetford)
+
+[batch] T8_SHOES_GATHERER_ORE..T8_SHOES_PLATE_GATHERER_STONE
+[ok] batch T8_SHOES_GATHERER_ORE..T8_SHOES_PLATE_GATHERER_STONE (Bridgewatch)
+[ok] batch T8_SHOES_GATHERER_ORE..T8_SHOES_PLATE_GATHERER_STONE (Martlock)
+[ok] batch T8_SHOES_GATHERER_ORE..T8_SHOES_PLATE_GATHERER_STONE (Fort Sterling)
+[ok] batch T8_SHOES_GATHERER_ORE..T8_SHOES_PLATE_GATHERER_STONE (Lymhurst)
+[ok] batch T8_SHOES_GATHERER_ORE..T8_SHOES_PLATE_GATHERER_STONE (Thetford)
+
+[batch] T8_SHOES_PLATE_SET1..T8_ARMOR_LEATHER_SET1
+[ok] batch T8_SHOES_PLATE_SET1..T8_ARMOR_LEATHER_SET1 (Bridgewatch)
+[ok] batch T8_SHOES_PLATE_SET1..T8_ARMOR_LEATHER_SET1 (Martlock)
+[ok] batch T8_SHOES_PLATE_SET1..T8_ARMOR_LEATHER_SET1 (Fort Sterling)
+[ok] batch T8_SHOES_PLATE_SET1..T8_ARMOR_LEATHER_SET1 (Lymhurst)
+[ok] batch T8_SHOES_PLATE_SET1..T8_ARMOR_LEATHER_SET1 (Thetford)
+
+[done] Saved 17500 rows -> priceindex.csv
+[2/3] Фільтрація цін...
+python: can't open file 'C:\\Albion_parser\\scripts\\filter_items_prices.py': [Errno 2] No such file or directory
+[ERR] filter_items_prices.py завершився з помилкою.
+==================================================
+[START] Albion Parser Auto Update  13.10.2025 17:03:29,53
+[1/3] Оновлення цін...
+[info] Starting enhanced batch fetch with enchants @1-@3...
+[ok] Loaded 175 item codes
+
+[batch] code..T8_2H_CLAWPAIR
+[ok] batch code..T8_2H_CLAWPAIR (Bridgewatch)
+[ok] batch code..T8_2H_CLAWPAIR (Martlock)
+[ok] batch code..T8_2H_CLAWPAIR (Fort Sterling)
+[ok] batch code..T8_2H_CLAWPAIR (Lymhurst)
+[ok] batch code..T8_2H_CLAWPAIR (Thetford)
+
+[batch] T8_2H_CLAYMORE..T8_2H_DUALAXE_KEEPER
+[ok] batch T8_2H_CLAYMORE..T8_2H_DUALAXE_KEEPER (Bridgewatch)
+[ok] batch T8_2H_CLAYMORE..T8_2H_DUALAXE_KEEPER (Martlock)
+[ok] batch T8_2H_CLAYMORE..T8_2H_DUALAXE_KEEPER (Fort Sterling)
+[ok] batch T8_2H_CLAYMORE..T8_2H_DUALAXE_KEEPER (Lymhurst)
+[ok] batch T8_2H_CLAYMORE..T8_2H_DUALAXE_KEEPER (Thetford)
+
+[batch] T8_2H_DUALCROSSBOW_CRYSTAL..T8_2H_GLAIVE_CRYSTAL
+[ok] batch T8_2H_DUALCROSSBOW_CRYSTAL..T8_2H_GLAIVE_CRYSTAL (Bridgewatch)
+[ok] batch T8_2H_DUALCROSSBOW_CRYSTAL..T8_2H_GLAIVE_CRYSTAL (Martlock)
+[ok] batch T8_2H_DUALCROSSBOW_CRYSTAL..T8_2H_GLAIVE_CRYSTAL (Fort Sterling)
+[ok] batch T8_2H_DUALCROSSBOW_CRYSTAL..T8_2H_GLAIVE_CRYSTAL (Lymhurst)
+[ok] batch T8_2H_DUALCROSSBOW_CRYSTAL..T8_2H_GLAIVE_CRYSTAL (Thetford)
+
+[batch] T8_2H_HALBERD..T8_2H_INFERNOSTAFF_MORGANA
+[ok] batch T8_2H_HALBERD..T8_2H_INFERNOSTAFF_MORGANA (Bridgewatch)
+[ok] batch T8_2H_HALBERD..T8_2H_INFERNOSTAFF_MORGANA (Martlock)
+[ok] batch T8_2H_HALBERD..T8_2H_INFERNOSTAFF_MORGANA (Fort Sterling)
+[ok] batch T8_2H_HALBERD..T8_2H_INFERNOSTAFF_MORGANA (Lymhurst)
+[ok] batch T8_2H_HALBERD..T8_2H_INFERNOSTAFF_MORGANA (Thetford)
+
+[batch] T8_2H_KNUCKLES_AVALON..T8_2H_QUARTERSTAFF_AVALON
+[ok] batch T8_2H_KNUCKLES_AVALON..T8_2H_QUARTERSTAFF_AVALON (Bridgewatch)
+[ok] batch T8_2H_KNUCKLES_AVALON..T8_2H_QUARTERSTAFF_AVALON (Martlock)
+[ok] batch T8_2H_KNUCKLES_AVALON..T8_2H_QUARTERSTAFF_AVALON (Fort Sterling)
+[ok] batch T8_2H_KNUCKLES_AVALON..T8_2H_QUARTERSTAFF_AVALON (Lymhurst)
+[ok] batch T8_2H_KNUCKLES_AVALON..T8_2H_QUARTERSTAFF_AVALON (Thetford)
+
+[batch] T8_2H_RAM_KEEPER..T8_ARMOR_CLOTH_FEY
+[ok] batch T8_2H_RAM_KEEPER..T8_ARMOR_CLOTH_FEY (Bridgewatch)
+[ok] batch T8_2H_RAM_KEEPER..T8_ARMOR_CLOTH_FEY (Martlock)
+[ok] batch T8_2H_RAM_KEEPER..T8_ARMOR_CLOTH_FEY (Fort Sterling)
+[ok] batch T8_2H_RAM_KEEPER..T8_ARMOR_CLOTH_FEY (Lymhurst)
+[ok] batch T8_2H_RAM_KEEPER..T8_ARMOR_CLOTH_FEY (Thetford)
+
+[batch] T8_ARMOR_CLOTH_KEEPER..T8_ARMOR_GATHERER_ORE
+[ok] batch T8_ARMOR_CLOTH_KEEPER..T8_ARMOR_GATHERER_ORE (Bridgewatch)
+[ok] batch T8_ARMOR_CLOTH_KEEPER..T8_ARMOR_GATHERER_ORE (Martlock)
+[ok] batch T8_ARMOR_CLOTH_KEEPER..T8_ARMOR_GATHERER_ORE (Fort Sterling)
+[ok] batch T8_ARMOR_CLOTH_KEEPER..T8_ARMOR_GATHERER_ORE (Lymhurst)
+[ok] batch T8_ARMOR_CLOTH_KEEPER..T8_ARMOR_GATHERER_ORE (Thetford)
+
+[batch] T8_ARMOR_GATHERER_ROCK..T8_ARMOR_LEATHER_SET3
+[ok] batch T8_ARMOR_GATHERER_ROCK..T8_ARMOR_LEATHER_SET3 (Bridgewatch)
+[ok] batch T8_ARMOR_GATHERER_ROCK..T8_ARMOR_LEATHER_SET3 (Martlock)
+[ok] batch T8_ARMOR_GATHERER_ROCK..T8_ARMOR_LEATHER_SET3 (Fort Sterling)
+[ok] batch T8_ARMOR_GATHERER_ROCK..T8_ARMOR_LEATHER_SET3 (Lymhurst)
+[ok] batch T8_ARMOR_GATHERER_ROCK..T8_ARMOR_LEATHER_SET3 (Thetford)
+
+[batch] T8_ARMOR_LEATHER_UNDEAD..T8_CAPEITEM_FW_FORTSTERLING
+[ok] batch T8_ARMOR_LEATHER_UNDEAD..T8_CAPEITEM_FW_FORTSTERLING (Bridgewatch)
+[ok] batch T8_ARMOR_LEATHER_UNDEAD..T8_CAPEITEM_FW_FORTSTERLING (Martlock)
+[ok] batch T8_ARMOR_LEATHER_UNDEAD..T8_CAPEITEM_FW_FORTSTERLING (Fort Sterling)
+[ok] batch T8_ARMOR_LEATHER_UNDEAD..T8_CAPEITEM_FW_FORTSTERLING (Lymhurst)
+[ok] batch T8_ARMOR_LEATHER_UNDEAD..T8_CAPEITEM_FW_FORTSTERLING (Thetford)
+
+[batch] T8_CAPEITEM_FW_LYMHURST..T8_HEAD_CLOTH_ROYAL
+[ok] batch T8_CAPEITEM_FW_LYMHURST..T8_HEAD_CLOTH_ROYAL (Bridgewatch)
+[ok] batch T8_CAPEITEM_FW_LYMHURST..T8_HEAD_CLOTH_ROYAL (Martlock)
+[ok] batch T8_CAPEITEM_FW_LYMHURST..T8_HEAD_CLOTH_ROYAL (Fort Sterling)
+[ok] batch T8_CAPEITEM_FW_LYMHURST..T8_HEAD_CLOTH_ROYAL (Lymhurst)
+[ok] batch T8_CAPEITEM_FW_LYMHURST..T8_HEAD_CLOTH_ROYAL (Thetford)
+
+[batch] T8_HEAD_CLOTH_SET1..T8_HEAD_LEATHER_FEY
+[ok] batch T8_HEAD_CLOTH_SET1..T8_HEAD_LEATHER_FEY (Bridgewatch)
+[ok] batch T8_HEAD_CLOTH_SET1..T8_HEAD_LEATHER_FEY (Martlock)
+[ok] batch T8_HEAD_CLOTH_SET1..T8_HEAD_LEATHER_FEY (Fort Sterling)
+[ok] batch T8_HEAD_CLOTH_SET1..T8_HEAD_LEATHER_FEY (Lymhurst)
+[ok] batch T8_HEAD_CLOTH_SET1..T8_HEAD_LEATHER_FEY (Thetford)
+
+[batch] T8_HEAD_LEATHER_MORGANA..T8_HEAD_PLATE_SET2
+[ok] batch T8_HEAD_LEATHER_MORGANA..T8_HEAD_PLATE_SET2 (Bridgewatch)
+[ok] batch T8_HEAD_LEATHER_MORGANA..T8_HEAD_PLATE_SET2 (Martlock)
+[ok] batch T8_HEAD_LEATHER_MORGANA..T8_HEAD_PLATE_SET2 (Fort Sterling)
+[ok] batch T8_HEAD_LEATHER_MORGANA..T8_HEAD_PLATE_SET2 (Lymhurst)
+[ok] batch T8_HEAD_LEATHER_MORGANA..T8_HEAD_PLATE_SET2 (Thetford)
+
+[batch] T8_HEAD_PLATE_SET3..T8_MAIN_DAGGER
+[ok] batch T8_HEAD_PLATE_SET3..T8_MAIN_DAGGER (Bridgewatch)
+[ok] batch T8_HEAD_PLATE_SET3..T8_MAIN_DAGGER (Martlock)
+[ok] batch T8_HEAD_PLATE_SET3..T8_MAIN_DAGGER (Fort Sterling)
+[ok] batch T8_HEAD_PLATE_SET3..T8_MAIN_DAGGER (Lymhurst)
+[ok] batch T8_HEAD_PLATE_SET3..T8_MAIN_DAGGER (Thetford)
+
+[batch] T8_MAIN_FIRESTAFF..T8_MAIN_SPEAR
+[ok] batch T8_MAIN_FIRESTAFF..T8_MAIN_SPEAR (Bridgewatch)
+[ok] batch T8_MAIN_FIRESTAFF..T8_MAIN_SPEAR (Martlock)
+[ok] batch T8_MAIN_FIRESTAFF..T8_MAIN_SPEAR (Fort Sterling)
+[ok] batch T8_MAIN_FIRESTAFF..T8_MAIN_SPEAR (Lymhurst)
+[ok] batch T8_MAIN_FIRESTAFF..T8_MAIN_SPEAR (Thetford)
+
+[batch] T8_MAIN_SPEAR_KEEPER..T8_OFF_TORCH
+[ok] batch T8_MAIN_SPEAR_KEEPER..T8_OFF_TORCH (Bridgewatch)
+[ok] batch T8_MAIN_SPEAR_KEEPER..T8_OFF_TORCH (Martlock)
+[ok] batch T8_MAIN_SPEAR_KEEPER..T8_OFF_TORCH (Fort Sterling)
+[ok] batch T8_MAIN_SPEAR_KEEPER..T8_OFF_TORCH (Lymhurst)
+[ok] batch T8_MAIN_SPEAR_KEEPER..T8_OFF_TORCH (Thetford)
+
+[batch] T8_OFF_TOTEM_KEEPER..T8_SHOES_GATHERER_HIDE
+[ok] batch T8_OFF_TOTEM_KEEPER..T8_SHOES_GATHERER_HIDE (Bridgewatch)
+[ok] batch T8_OFF_TOTEM_KEEPER..T8_SHOES_GATHERER_HIDE (Martlock)
+[ok] batch T8_OFF_TOTEM_KEEPER..T8_SHOES_GATHERER_HIDE (Fort Sterling)
+[ok] batch T8_OFF_TOTEM_KEEPER..T8_SHOES_GATHERER_HIDE (Lymhurst)
+[ok] batch T8_OFF_TOTEM_KEEPER..T8_SHOES_GATHERER_HIDE (Thetford)
+
+[batch] T8_SHOES_GATHERER_ORE..T8_SHOES_PLATE_GATHERER_STONE
+[ok] batch T8_SHOES_GATHERER_ORE..T8_SHOES_PLATE_GATHERER_STONE (Bridgewatch)
+[ok] batch T8_SHOES_GATHERER_ORE..T8_SHOES_PLATE_GATHERER_STONE (Martlock)
+[ok] batch T8_SHOES_GATHERER_ORE..T8_SHOES_PLATE_GATHERER_STONE (Fort Sterling)
+[ok] batch T8_SHOES_GATHERER_ORE..T8_SHOES_PLATE_GATHERER_STONE (Lymhurst)
+[ok] batch T8_SHOES_GATHERER_ORE..T8_SHOES_PLATE_GATHERER_STONE (Thetford)
+
+[batch] T8_SHOES_PLATE_SET1..T8_ARMOR_LEATHER_SET1
+[ok] batch T8_SHOES_PLATE_SET1..T8_ARMOR_LEATHER_SET1 (Bridgewatch)
+[ok] batch T8_SHOES_PLATE_SET1..T8_ARMOR_LEATHER_SET1 (Martlock)
+[ok] batch T8_SHOES_PLATE_SET1..T8_ARMOR_LEATHER_SET1 (Fort Sterling)
+[ok] batch T8_SHOES_PLATE_SET1..T8_ARMOR_LEATHER_SET1 (Lymhurst)
+[ok] batch T8_SHOES_PLATE_SET1..T8_ARMOR_LEATHER_SET1 (Thetford)
+
+[done] Saved 17500 rows -> priceindex.csv
+[2/3] Фільтрація цін...
+usage: filter_prices.py [-h] --in INFILE --out OUTFILE
+filter_prices.py: error: the following arguments are required: --in, --out
+[ERR] filter_items_prices.py завершився з помилкою.
+==================================================
+[START] Albion Parser Auto Update  13.10.2025 17:15:33,05
+[1/3] Оновлення цін...
+[info] Starting enhanced batch fetch with enchants @1-@3...
+[ok] Loaded 175 item codes
+
+[batch] code..T8_2H_CLAWPAIR
+[ok] batch code..T8_2H_CLAWPAIR (Bridgewatch)
+[ok] batch code..T8_2H_CLAWPAIR (Martlock)
+[ok] batch code..T8_2H_CLAWPAIR (Fort Sterling)
+[ok] batch code..T8_2H_CLAWPAIR (Lymhurst)
+[ok] batch code..T8_2H_CLAWPAIR (Thetford)
+
+[batch] T8_2H_CLAYMORE..T8_2H_DUALAXE_KEEPER
+[ok] batch T8_2H_CLAYMORE..T8_2H_DUALAXE_KEEPER (Bridgewatch)
+[ok] batch T8_2H_CLAYMORE..T8_2H_DUALAXE_KEEPER (Martlock)
+[ok] batch T8_2H_CLAYMORE..T8_2H_DUALAXE_KEEPER (Fort Sterling)
+[ok] batch T8_2H_CLAYMORE..T8_2H_DUALAXE_KEEPER (Lymhurst)
+[ok] batch T8_2H_CLAYMORE..T8_2H_DUALAXE_KEEPER (Thetford)
+
+[batch] T8_2H_DUALCROSSBOW_CRYSTAL..T8_2H_GLAIVE_CRYSTAL
+[ok] batch T8_2H_DUALCROSSBOW_CRYSTAL..T8_2H_GLAIVE_CRYSTAL (Bridgewatch)
+[ok] batch T8_2H_DUALCROSSBOW_CRYSTAL..T8_2H_GLAIVE_CRYSTAL (Martlock)
+[ok] batch T8_2H_DUALCROSSBOW_CRYSTAL..T8_2H_GLAIVE_CRYSTAL (Fort Sterling)
+[ok] batch T8_2H_DUALCROSSBOW_CRYSTAL..T8_2H_GLAIVE_CRYSTAL (Lymhurst)
+[ok] batch T8_2H_DUALCROSSBOW_CRYSTAL..T8_2H_GLAIVE_CRYSTAL (Thetford)
+
+[batch] T8_2H_HALBERD..T8_2H_INFERNOSTAFF_MORGANA
+[ok] batch T8_2H_HALBERD..T8_2H_INFERNOSTAFF_MORGANA (Bridgewatch)
+[ok] batch T8_2H_HALBERD..T8_2H_INFERNOSTAFF_MORGANA (Martlock)
+[ok] batch T8_2H_HALBERD..T8_2H_INFERNOSTAFF_MORGANA (Fort Sterling)
+[ok] batch T8_2H_HALBERD..T8_2H_INFERNOSTAFF_MORGANA (Lymhurst)
+[ok] batch T8_2H_HALBERD..T8_2H_INFERNOSTAFF_MORGANA (Thetford)
+
+[batch] T8_2H_KNUCKLES_AVALON..T8_2H_QUARTERSTAFF_AVALON
+[ok] batch T8_2H_KNUCKLES_AVALON..T8_2H_QUARTERSTAFF_AVALON (Bridgewatch)
+[ok] batch T8_2H_KNUCKLES_AVALON..T8_2H_QUARTERSTAFF_AVALON (Martlock)
+[ok] batch T8_2H_KNUCKLES_AVALON..T8_2H_QUARTERSTAFF_AVALON (Fort Sterling)
+[ok] batch T8_2H_KNUCKLES_AVALON..T8_2H_QUARTERSTAFF_AVALON (Lymhurst)
+[ok] batch T8_2H_KNUCKLES_AVALON..T8_2H_QUARTERSTAFF_AVALON (Thetford)
+
+[batch] T8_2H_RAM_KEEPER..T8_ARMOR_CLOTH_FEY
+[ok] batch T8_2H_RAM_KEEPER..T8_ARMOR_CLOTH_FEY (Bridgewatch)
+[ok] batch T8_2H_RAM_KEEPER..T8_ARMOR_CLOTH_FEY (Martlock)
+[ok] batch T8_2H_RAM_KEEPER..T8_ARMOR_CLOTH_FEY (Fort Sterling)
+[ok] batch T8_2H_RAM_KEEPER..T8_ARMOR_CLOTH_FEY (Lymhurst)
+[ok] batch T8_2H_RAM_KEEPER..T8_ARMOR_CLOTH_FEY (Thetford)
+
+[batch] T8_ARMOR_CLOTH_KEEPER..T8_ARMOR_GATHERER_ORE
+[ok] batch T8_ARMOR_CLOTH_KEEPER..T8_ARMOR_GATHERER_ORE (Bridgewatch)
+[ok] batch T8_ARMOR_CLOTH_KEEPER..T8_ARMOR_GATHERER_ORE (Martlock)
+[ok] batch T8_ARMOR_CLOTH_KEEPER..T8_ARMOR_GATHERER_ORE (Fort Sterling)
+[ok] batch T8_ARMOR_CLOTH_KEEPER..T8_ARMOR_GATHERER_ORE (Lymhurst)
+[ok] batch T8_ARMOR_CLOTH_KEEPER..T8_ARMOR_GATHERER_ORE (Thetford)
+
+[batch] T8_ARMOR_GATHERER_ROCK..T8_ARMOR_LEATHER_SET3
+[ok] batch T8_ARMOR_GATHERER_ROCK..T8_ARMOR_LEATHER_SET3 (Bridgewatch)
+[ok] batch T8_ARMOR_GATHERER_ROCK..T8_ARMOR_LEATHER_SET3 (Martlock)
+[ok] batch T8_ARMOR_GATHERER_ROCK..T8_ARMOR_LEATHER_SET3 (Fort Sterling)
+[ok] batch T8_ARMOR_GATHERER_ROCK..T8_ARMOR_LEATHER_SET3 (Lymhurst)
+[ok] batch T8_ARMOR_GATHERER_ROCK..T8_ARMOR_LEATHER_SET3 (Thetford)
+
+[batch] T8_ARMOR_LEATHER_UNDEAD..T8_CAPEITEM_FW_FORTSTERLING
+[ok] batch T8_ARMOR_LEATHER_UNDEAD..T8_CAPEITEM_FW_FORTSTERLING (Bridgewatch)
+[ok] batch T8_ARMOR_LEATHER_UNDEAD..T8_CAPEITEM_FW_FORTSTERLING (Martlock)
+[ok] batch T8_ARMOR_LEATHER_UNDEAD..T8_CAPEITEM_FW_FORTSTERLING (Fort Sterling)
+[ok] batch T8_ARMOR_LEATHER_UNDEAD..T8_CAPEITEM_FW_FORTSTERLING (Lymhurst)
+[ok] batch T8_ARMOR_LEATHER_UNDEAD..T8_CAPEITEM_FW_FORTSTERLING (Thetford)
+
+[batch] T8_CAPEITEM_FW_LYMHURST..T8_HEAD_CLOTH_ROYAL
+[ok] batch T8_CAPEITEM_FW_LYMHURST..T8_HEAD_CLOTH_ROYAL (Bridgewatch)
+[ok] batch T8_CAPEITEM_FW_LYMHURST..T8_HEAD_CLOTH_ROYAL (Martlock)
+[ok] batch T8_CAPEITEM_FW_LYMHURST..T8_HEAD_CLOTH_ROYAL (Fort Sterling)
+[ok] batch T8_CAPEITEM_FW_LYMHURST..T8_HEAD_CLOTH_ROYAL (Lymhurst)
+[ok] batch T8_CAPEITEM_FW_LYMHURST..T8_HEAD_CLOTH_ROYAL (Thetford)
+
+[batch] T8_HEAD_CLOTH_SET1..T8_HEAD_LEATHER_FEY
+[ok] batch T8_HEAD_CLOTH_SET1..T8_HEAD_LEATHER_FEY (Bridgewatch)
+[ok] batch T8_HEAD_CLOTH_SET1..T8_HEAD_LEATHER_FEY (Martlock)
+[ok] batch T8_HEAD_CLOTH_SET1..T8_HEAD_LEATHER_FEY (Fort Sterling)
+[ok] batch T8_HEAD_CLOTH_SET1..T8_HEAD_LEATHER_FEY (Lymhurst)
+[ok] batch T8_HEAD_CLOTH_SET1..T8_HEAD_LEATHER_FEY (Thetford)
+
+[batch] T8_HEAD_LEATHER_MORGANA..T8_HEAD_PLATE_SET2
+[ok] batch T8_HEAD_LEATHER_MORGANA..T8_HEAD_PLATE_SET2 (Bridgewatch)
+[ok] batch T8_HEAD_LEATHER_MORGANA..T8_HEAD_PLATE_SET2 (Martlock)
+[ok] batch T8_HEAD_LEATHER_MORGANA..T8_HEAD_PLATE_SET2 (Fort Sterling)
+[ok] batch T8_HEAD_LEATHER_MORGANA..T8_HEAD_PLATE_SET2 (Lymhurst)
+[ok] batch T8_HEAD_LEATHER_MORGANA..T8_HEAD_PLATE_SET2 (Thetford)
+
+[batch] T8_HEAD_PLATE_SET3..T8_MAIN_DAGGER
+[ok] batch T8_HEAD_PLATE_SET3..T8_MAIN_DAGGER (Bridgewatch)
+[ok] batch T8_HEAD_PLATE_SET3..T8_MAIN_DAGGER (Martlock)
+[ok] batch T8_HEAD_PLATE_SET3..T8_MAIN_DAGGER (Fort Sterling)
+[ok] batch T8_HEAD_PLATE_SET3..T8_MAIN_DAGGER (Lymhurst)
+[ok] batch T8_HEAD_PLATE_SET3..T8_MAIN_DAGGER (Thetford)
+
+[batch] T8_MAIN_FIRESTAFF..T8_MAIN_SPEAR
+[ok] batch T8_MAIN_FIRESTAFF..T8_MAIN_SPEAR (Bridgewatch)
+[ok] batch T8_MAIN_FIRESTAFF..T8_MAIN_SPEAR (Martlock)
+[ok] batch T8_MAIN_FIRESTAFF..T8_MAIN_SPEAR (Fort Sterling)
+[ok] batch T8_MAIN_FIRESTAFF..T8_MAIN_SPEAR (Lymhurst)
+[ok] batch T8_MAIN_FIRESTAFF..T8_MAIN_SPEAR (Thetford)
+
+[batch] T8_MAIN_SPEAR_KEEPER..T8_OFF_TORCH
+[ok] batch T8_MAIN_SPEAR_KEEPER..T8_OFF_TORCH (Bridgewatch)
+[ok] batch T8_MAIN_SPEAR_KEEPER..T8_OFF_TORCH (Martlock)
+[ok] batch T8_MAIN_SPEAR_KEEPER..T8_OFF_TORCH (Fort Sterling)
+[ok] batch T8_MAIN_SPEAR_KEEPER..T8_OFF_TORCH (Lymhurst)
+[ok] batch T8_MAIN_SPEAR_KEEPER..T8_OFF_TORCH (Thetford)
+
+[batch] T8_OFF_TOTEM_KEEPER..T8_SHOES_GATHERER_HIDE
+[ok] batch T8_OFF_TOTEM_KEEPER..T8_SHOES_GATHERER_HIDE (Bridgewatch)
+[ok] batch T8_OFF_TOTEM_KEEPER..T8_SHOES_GATHERER_HIDE (Martlock)
+[ok] batch T8_OFF_TOTEM_KEEPER..T8_SHOES_GATHERER_HIDE (Fort Sterling)
+[ok] batch T8_OFF_TOTEM_KEEPER..T8_SHOES_GATHERER_HIDE (Lymhurst)
+[ok] batch T8_OFF_TOTEM_KEEPER..T8_SHOES_GATHERER_HIDE (Thetford)
+
+[batch] T8_SHOES_GATHERER_ORE..T8_SHOES_PLATE_GATHERER_STONE
+[ok] batch T8_SHOES_GATHERER_ORE..T8_SHOES_PLATE_GATHERER_STONE (Bridgewatch)
+[ok] batch T8_SHOES_GATHERER_ORE..T8_SHOES_PLATE_GATHERER_STONE (Martlock)
+[ok] batch T8_SHOES_GATHERER_ORE..T8_SHOES_PLATE_GATHERER_STONE (Fort Sterling)
+[ok] batch T8_SHOES_GATHERER_ORE..T8_SHOES_PLATE_GATHERER_STONE (Lymhurst)
+[ok] batch T8_SHOES_GATHERER_ORE..T8_SHOES_PLATE_GATHERER_STONE (Thetford)
+
+[batch] T8_SHOES_PLATE_SET1..T8_ARMOR_LEATHER_SET1
+[ok] batch T8_SHOES_PLATE_SET1..T8_ARMOR_LEATHER_SET1 (Bridgewatch)
+[ok] batch T8_SHOES_PLATE_SET1..T8_ARMOR_LEATHER_SET1 (Martlock)
+[ok] batch T8_SHOES_PLATE_SET1..T8_ARMOR_LEATHER_SET1 (Fort Sterling)
+[ok] batch T8_SHOES_PLATE_SET1..T8_ARMOR_LEATHER_SET1 (Lymhurst)
+[ok] batch T8_SHOES_PLATE_SET1..T8_ARMOR_LEATHER_SET1 (Thetford)
+
+[done] Saved 17500 rows -> priceindex.csv
+[2/3] Фільтрація цін...
+[ok] saved C:\Albion_parser\items_prices_filtered.csv, rows=444 (filtered from 17500)
+  � Used quality filter: [3, 2, 1]
+  � City priority: Fort Sterling, Lymhurst, Bridgewatch, Martlock, Thetford
+[3/3] Генерація HTML...
+[auto] Using bundles file: bundles_full.json
+[ok] Bundles loaded: 107
+[ok] Prices indexed: 444
+[001] Blight Staff Group PvP Healer Build      | subtotal=  19,400,221 | total=  24,250,276
+[002] Hallowfall Healer Group PvP Build        | subtotal=  21,405,525 | total=  26,756,906
+[003] Heron Spear Group PvP Build              | subtotal=  34,331,398 | total=  42,914,247
+[004] Cursed Skull Group PvP Build             | subtotal=   9,849,989 | total=  12,312,486
+[005] Demonic Staff Group PvP Build            | subtotal=  10,949,978 | total=  13,687,472
+[006] Great Frost Staff Group PvP Build        | subtotal=  20,824,978 | total=  26,031,222
+[007] Primal Staff Support Group PvP Build     | subtotal=  16,494,291 | total=  20,617,863
+[008] 1H Dagger Solo PvP Build                 | subtotal=  19,308,985 | total=  24,136,231
+[009] 1H Spear Solo Mists & Corrupted Dungeons | subtotal=  30,237,852 | total=  37,797,315
+[010] Battleaxe Solo PvP Build                 | subtotal=  35,539,871 | total=  44,424,838
+[011] Bloodletter Open World PvP Build         | subtotal=  31,254,529 | total=  39,068,161
+[012] Brawler Gloves Solo PvP Build            | subtotal=  22,938,558 | total=  28,673,197
+[013] Carving Sword Solo PvP Build             | subtotal=  29,897,987 | total=  37,372,483
+[014] Claymore Solo PvP Build                  | subtotal=  23,098,990 | total=  28,873,737
+[015] Daybreaker PvP Build                     | subtotal=  22,637,851 | total=  28,297,313
+[016] Deathgivers Solo PvP Build               | subtotal=  33,849,657 | total=  42,312,071
+[017] Double Bladed Staff Open World PvP Build | subtotal=  24,949,991 | total=  31,187,488
+[018] Dual Swords Open World PvP Build         | subtotal=  23,348,990 | total=  29,186,237
+[019] Fists of Avalon Solo PvP Build           | subtotal=  18,582,328 | total=  23,227,910
+[020] Grailseeker Ganking PvP Build            | subtotal=  10,037,966 | total=  12,547,457
+[021] Great Hammer Solo PvP Build              | subtotal=  24,649,983 | total=  30,812,478
+[022] Hellfire Hands Solo PvP Build            | subtotal=  26,398,957 | total=  32,998,696
+[023] Heron Spear Solo PvP Build               | subtotal=  37,939,860 | total=  47,424,825
+[024] 1H Cursed Staff Open World PvP Build     | subtotal=  31,238,986 | total=  39,048,732
+[025] 1H Fire Staff Mists & Corrupted Dungeons | subtotal=  30,678,985 | total=  38,348,731
+[026] 2H Crossbow Open World & Mists PvP Build | subtotal=  19,538,978 | total=  24,423,722
+[027] Arclight Blasters PvP Build              | subtotal=  10,537,991 | total=  13,172,488
+[028] Boltcasters Solo PvP Build               | subtotal=  23,796,987 | total=  29,746,233
+[029] Bow Solo Mists & Corrupted Dungeons PvP  | subtotal=  32,789,998 | total=  40,987,497
+[030] Bow of Badon Solo Mists & Corrupted Dung | subtotal=  34,246,982 | total=  42,808,727
+[031] Cursed Skull Solo PvP Build              | subtotal=  18,839,992 | total=  23,549,990
+[032] Great Cursed Staff Solo PvP Build        | subtotal=  26,536,981 | total=  33,171,226
+[033] Light Crossbow Open World PvP Build      | subtotal=  24,054,542 | total=  30,068,177
+[034] Skystrider Bow PvP Build                 | subtotal=  16,996,982 | total=  21,246,227
+[035] Blight Staff Group PvE Healer Build      | subtotal=  21,590,892 | total=  26,988,615
+[036] Hallowfall Healer Group PvE Build        | subtotal=  23,412,216 | total=  29,265,270
+[037] 1H Dagger DPS Group PvE Build            | subtotal=  14,204,951 | total=  17,756,188
+[038] Battleaxe Dungeon PvE Build              | subtotal=  34,031,414 | total=  42,539,267
+[039] Pike Solo PvP Build                      | subtotal=  19,155,883 | total=  23,944,853
+[040] Quarter Staff Solo PvP Build             | subtotal=  20,949,991 | total=  26,187,488
+[041] Realmbreaker Group PvE Build             | subtotal=  23,984,881 | total=  29,981,101
+[042] Spiked Gauntlets Solo PvE Build          | subtotal=  18,892,990 | total=  23,616,237
+[043] The Hand of Khor Greataxe Dungeon PvE Bu | subtotal=  23,131,544 | total=  28,914,430
+[044] 1H Arcane Staff Solo PvP Build           | subtotal=  24,828,863 | total=  31,036,078
+[045] Blazing Staff Group PvE Build            | subtotal=  27,448,561 | total=  34,310,701
+[046] Bow Group PvE Build                      | subtotal=  26,458,992 | total=  33,073,740
+[047] Chillhowl Group PvE Build                | subtotal=  14,599,992 | total=  18,249,990
+[048] Great Frost Staff Solo PvP Build         | subtotal=  28,436,981 | total=  35,546,226
+[049] Infernal Staff Solo PvP Build            | subtotal=  20,349,975 | total=  25,437,468
+[050] Light Crossbow Group PvE Build           | subtotal=  12,909,971 | total=  16,137,463
+[051] Longbow Group PvE Build                  | subtotal=  25,758,986 | total=  32,198,732
+[052] Rotcaller Staff PvE Build                | subtotal=  14,949,994 | total=  18,687,492
+[053] Shadowcaller DPS Group PvE Build         | subtotal=  12,305,953 | total=  15,382,441
+[054] Shadowcaller PvE Build                   | subtotal=  24,180,413 | total=  30,225,516
+[055] Shadowcaller Support Group PvE Build     | subtotal=  17,903,414 | total=  22,379,267
+[056] Vendetta's Wrath Staff Solo Dungeon PvE  | subtotal=  20,891,650 | total=  26,114,562
+[057] Vendetta's Wrath Staff Solo PvP Build    | subtotal=  22,150,097 | total=  27,687,621
+[058] Warbow Solo Mists & Corrupted Dungeons B | subtotal=  28,995,982 | total=  36,244,977
+[059] Weeping Repeater Group PvE Build         | subtotal=  10,609,798 | total=  13,262,247
+[060] Wildfire Staff Group PvE Build           | subtotal=  17,759,967 | total=  22,199,958
+[061] Wildfire Staff Open World & Mists PvP Bu | subtotal=  31,178,983 | total=  38,973,728
+[062] Witchwork Staff Group PvE Build          | subtotal=  18,599,991 | total=  23,249,988
+[063] Incubus Mace PvE Build                   | subtotal=  26,219,663 | total=  32,774,578
+[064] Bear Paws Ganking PvP Build              | subtotal=  28,698,873 | total=  35,873,591
+[065] Claws Ganking PvP Build                  | subtotal=  26,748,986 | total=  33,436,232
+[066] 1H Frost Staff Ganking Build             | subtotal=  17,943,522 | total=  22,429,402
+[067] 2H Crossbow Ganking PvP Build            | subtotal=  16,999,987 | total=  21,249,983
+[068] Fiber Harvesting Build                   | subtotal=  16,787,520 | total=  20,984,400
+[069] Fisherman Gathering Build                | subtotal=  19,560,494 | total=  24,450,617
+[070] Lumberjack Gathering Build               | subtotal=   9,529,467 | total=  11,911,833
+[071] Miner Gathering Build                    | subtotal=   9,468,979 | total=  11,836,223
+[072] Quarrier Gathering Build                 | subtotal=   8,891,835 | total=  11,114,793
+[073] Skinning Gathering Build                 | subtotal=  18,295,525 | total=  22,869,406
+[074] Small Scale Infernal Scythe PvP Build    | subtotal=  12,486,208 | total=  15,607,760
+[075] Dawnsong Group PvP Build                 | subtotal=  15,549,991 | total=  19,437,488
+[076] Damnation Staff ZvZ PvP Build            | subtotal=  15,047,535 | total=  18,809,418
+[077] Hand of Justice ZvZ Build                | subtotal=  18,268,538 | total=  22,835,672
+[078] Blight Staff ZvZ PvP Healer Build        | subtotal=  22,917,228 | total=  28,646,535
+[079] Fallen Staff ZvZ PvP Build               | subtotal=  25,249,975 | total=  31,562,468
+[080] Rampant Staff ZvZ PvP Healer Build       | subtotal=  20,548,553 | total=  25,685,691
+[081] Bloodletter ZvZ PvP Build                | subtotal=  23,472,553 | total=  29,340,691
+[082] Carrioncaller ZvZ PvP Build              | subtotal=  13,598,563 | total=  16,998,203
+[083] Carving Sword ZvZ PvP Build              | subtotal=  26,863,887 | total=  33,579,858
+[084] Clarent Blade ZvZ PvP Build              | subtotal=  18,448,819 | total=  23,061,023
+[085] Fists of Avalon ZvZ PvP Build            | subtotal=  13,160,565 | total=  16,450,706
+[086] Halberd ZvZ PvP Build                    | subtotal=  18,828,644 | total=  23,535,805
+[087] Hellfire Hands ZvZ PvP Build             | subtotal=  17,423,530 | total=  21,779,412
+[088] Infernal Scythe ZvZ PvP Build            | subtotal=  12,924,973 | total=  16,156,216
+[089] Realmbreaker ZvZ PvP Build               | subtotal=  26,023,978 | total=  32,529,972
+[090] Rift Glaive ZvZ Bombing Build            | subtotal=  13,122,979 | total=  16,403,723
+[091] Spiked Gauntlets ZvZ PvP Build           | subtotal=  13,403,548 | total=  16,754,435
+[092] Spirithunter ZvZ PvP Build               | subtotal=  19,573,557 | total=  24,466,946
+[093] Ursine Maulers ZvZ PvP Build             | subtotal=  18,179,074 | total=  22,723,842
+[094] Energy Shaper ZvZ PvP Build              | subtotal=  15,599,993 | total=  19,499,991
+[095] Longbow ZvZ PvP Build                    | subtotal=  28,098,557 | total=  35,123,196
+[096] Mistpiercer ZvZ PvP Build                | subtotal=  22,699,985 | total=  28,374,981
+[097] Occult Staff ZvZ Support Build           | subtotal=  15,973,642 | total=  19,967,052
+[098] Permafrost Prism ZvZ PvP Build           | subtotal=  19,278,209 | total=  24,097,761
+[099] Siegebow ZvZ Build                       | subtotal=  22,759,992 | total=  28,449,990
+[100] Wailing Bow ZvZ PvP Build                | subtotal=  16,459,984 | total=  20,574,980
+[101] Witchwork Staff ZvZ Build                | subtotal=  18,838,642 | total=  23,548,302
+[102] Icicle Staff ZvZ PvP Build               | subtotal=  16,398,555 | total=  20,498,193
+[103] Malevolent Locus ZvZ PvP Build           | subtotal=  18,548,544 | total=  23,185,680
+[104] Grovekeeper ZvZ PvP Build                | subtotal=  20,976,864 | total=  26,221,080
+[105] Oathkeepers Support ZvZ Build            | subtotal=  15,138,641 | total=  18,923,301
+[106] One Handed Mace PvP ZvZ Build            | subtotal=  22,498,730 | total=  28,123,412
+[107] Staff of Balance ZvZ PvP Build           | subtotal=  15,998,554 | total=  19,998,192
+[err] 'charmap' codec can't encode character '\u2192' in position 17: character maps to <undefined>
+==================================================
+[DONE] Завершено 13.10.2025 17:19:34,63
